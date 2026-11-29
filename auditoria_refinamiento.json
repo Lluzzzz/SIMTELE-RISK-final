@@ -1,0 +1,1034 @@
+[
+  {
+    "id": 0,
+    "scenario": 0,
+    "name": "Detención de emergencia",
+    "label": "NORMAL",
+    "stability": [
+      {
+        "method": "RK2",
+        "h": 0.15625,
+        "amp": 1,
+        "stable": true
+      },
+      {
+        "method": "RK4",
+        "h": 0.15625,
+        "amp": 1,
+        "stable": true
+      }
+    ],
+    "refinement": [
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 32,
+        "h": 0.15625,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 64,
+        "h": 0.078125,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 128,
+        "h": 0.0390625,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 32,
+        "h": 0.15625,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 64,
+        "h": 0.078125,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 128,
+        "h": 0.0390625,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 256,
+        "h": 0.01953125,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 512,
+        "h": 0.009765625,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 1024,
+        "h": 0.0048828125,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 256,
+        "h": 0.01953125,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 512,
+        "h": 0.009765625,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 1024,
+        "h": 0.0048828125,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 16,
+        "h": 0.3125,
+        "levels": 5,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 64,
+        "h": 0.078125,
+        "levels": 7,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 256,
+        "h": 0.01953125,
+        "levels": 9,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      }
+    ]
+  },
+  {
+    "id": 0,
+    "scenario": 1,
+    "name": "Detención de emergencia",
+    "label": "ESTRÉS",
+    "stability": [
+      {
+        "method": "RK2",
+        "h": 0.625,
+        "amp": 1,
+        "stable": true
+      },
+      {
+        "method": "RK4",
+        "h": 0.625,
+        "amp": 1,
+        "stable": true
+      }
+    ],
+    "refinement": [
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 16,
+        "h": 0.625,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 32,
+        "h": 0.3125,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 64,
+        "h": 0.15625,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 16,
+        "h": 0.625,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 32,
+        "h": 0.3125,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 64,
+        "h": 0.15625,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 128,
+        "h": 0.078125,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 256,
+        "h": 0.0390625,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 512,
+        "h": 0.01953125,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 128,
+        "h": 0.078125,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 256,
+        "h": 0.0390625,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 512,
+        "h": 0.01953125,
+        "levels": null,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 16,
+        "h": 0.625,
+        "levels": 5,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 64,
+        "h": 0.15625,
+        "levels": 7,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 256,
+        "h": 0.0390625,
+        "levels": 9,
+        "error": 0,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      }
+    ]
+  },
+  {
+    "id": 0,
+    "scenario": 2,
+    "name": "Detención de emergencia",
+    "label": "MAL_CONDICIONADO",
+    "stability": [
+      {
+        "method": "RK2",
+        "h": 0.31645847197032373,
+        "amp": 1,
+        "stable": true
+      },
+      {
+        "method": "RK4",
+        "h": 0.31645847197032373,
+        "amp": 1,
+        "stable": true
+      }
+    ],
+    "refinement": [
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 64,
+        "h": 0.31645847197032373,
+        "levels": null,
+        "error": 0.017302836894921292,
+        "order": null,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 128,
+        "h": 0.15822923598516186,
+        "levels": null,
+        "error": 0.004073431366496294,
+        "order": 2.086692089564641,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 256,
+        "h": 0.07911461799258093,
+        "levels": null,
+        "error": 0.0009884417122298927,
+        "order": 2.0430168015554218,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 64,
+        "h": 0.31645847197032373,
+        "levels": null,
+        "error": 0.00002190208939722993,
+        "order": null,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 128,
+        "h": 0.15822923598516186,
+        "levels": null,
+        "error": 0.0000012824931818755658,
+        "order": 4.094045444248994,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 256,
+        "h": 0.07911461799258093,
+        "levels": null,
+        "error": 7.757911291150776e-8,
+        "order": 4.04713906654223,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 512,
+        "h": 0.039557308996290466,
+        "levels": null,
+        "error": 0.00032599385266784964,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 1024,
+        "h": 0.019778654498145233,
+        "levels": null,
+        "error": 0.00008149886167529985,
+        "order": 1.9999929455774477,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 2048,
+        "h": 0.009889327249072617,
+        "levels": null,
+        "error": 0.000020374740342887776,
+        "order": 1.999998235175359,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 512,
+        "h": 0.039557308996290466,
+        "levels": null,
+        "error": 8.501473303113016e-9,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 1024,
+        "h": 0.019778654498145233,
+        "levels": null,
+        "error": 5.313403050877241e-10,
+        "order": 4.000004823155509,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 2048,
+        "h": 0.009889327249072617,
+        "levels": null,
+        "error": 3.3239189178857487e-11,
+        "order": 3.9986790580982117,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 16,
+        "h": 1.265833887881295,
+        "levels": 5,
+        "error": 0.0003122607094336871,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 64,
+        "h": 0.31645847197032373,
+        "levels": 7,
+        "error": 4.990710067431792e-10,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 256,
+        "h": 0.07911461799258093,
+        "levels": 9,
+        "error": 3.552713678800501e-15,
+        "order": null,
+        "roundoff": true,
+        "metric": "Error absoluto de integral"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "scenario": 0,
+    "name": "Oscilaciones por viento",
+    "label": "NORMAL",
+    "stability": [
+      {
+        "method": "RK2",
+        "h": 0.09375,
+        "amp": 0.9627061499250514,
+        "stable": true
+      },
+      {
+        "method": "RK4",
+        "h": 0.09375,
+        "amp": 0.9631958635825871,
+        "stable": true
+      }
+    ],
+    "refinement": [
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 128,
+        "h": 0.09375,
+        "levels": null,
+        "error": 0.0011176779480490708,
+        "order": null,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 256,
+        "h": 0.046875,
+        "levels": null,
+        "error": 0.00027674475688752725,
+        "order": 2.0138766548889966,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 512,
+        "h": 0.0234375,
+        "levels": null,
+        "error": 0.00006874318406678223,
+        "order": 2.0092674029151825,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 128,
+        "h": 0.09375,
+        "levels": null,
+        "error": 0.0000019596776480584888,
+        "order": null,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 256,
+        "h": 0.046875,
+        "levels": null,
+        "error": 1.2042507861048657e-7,
+        "order": 4.0244085907950895,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 512,
+        "h": 0.0234375,
+        "levels": null,
+        "error": 7.456204334510552e-9,
+        "order": 4.013550658399525,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 1024,
+        "h": 0.01171875,
+        "levels": null,
+        "error": 6.2485216653640485e-12,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 2048,
+        "h": 0.005859375,
+        "levels": null,
+        "error": 1.8766377340995177e-12,
+        "order": 1.7353647242569938,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 4096,
+        "h": 0.0029296875,
+        "levels": null,
+        "error": 4.88936148512753e-13,
+        "order": 1.9404322022217233,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 1024,
+        "h": 0.01171875,
+        "levels": null,
+        "error": 6.711140324022757e-12,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 2048,
+        "h": 0.005859375,
+        "levels": null,
+        "error": 4.1935899197653725e-13,
+        "order": 4.000300226859507,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 4096,
+        "h": 0.0029296875,
+        "levels": null,
+        "error": 2.6338306535755862e-14,
+        "order": 3.9929512976762025,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 16,
+        "h": 0.75,
+        "levels": 5,
+        "error": 0.0022416733233303655,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 64,
+        "h": 0.1875,
+        "levels": 7,
+        "error": 0.0000018429933500239276,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 256,
+        "h": 0.046875,
+        "levels": 9,
+        "error": 1.4812621615400978e-12,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "scenario": 1,
+    "name": "Oscilaciones por viento",
+    "label": "ESTRÉS",
+    "stability": [
+      {
+        "method": "RK2",
+        "h": 0.1875,
+        "amp": 0.9630591415672508,
+        "stable": true
+      },
+      {
+        "method": "RK4",
+        "h": 0.1875,
+        "amp": 0.9632059780707931,
+        "stable": true
+      }
+    ],
+    "refinement": [
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 64,
+        "h": 0.1875,
+        "levels": null,
+        "error": 0.19719796304067613,
+        "order": null,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 128,
+        "h": 0.09375,
+        "levels": null,
+        "error": 0.049147573912493636,
+        "order": 2.0044525422360584,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 256,
+        "h": 0.046875,
+        "levels": null,
+        "error": 0.01226740408365748,
+        "order": 2.002290210793432,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 64,
+        "h": 0.1875,
+        "levels": null,
+        "error": 0.0013820278487025328,
+        "order": null,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 128,
+        "h": 0.09375,
+        "levels": null,
+        "error": 0.00008537239001679686,
+        "order": 4.0168733086096715,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 256,
+        "h": 0.046875,
+        "levels": null,
+        "error": 0.000005316151182363504,
+        "order": 4.005315530246376,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 512,
+        "h": 0.0234375,
+        "levels": null,
+        "error": 0.0000936228151342533,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 1024,
+        "h": 0.01171875,
+        "levels": null,
+        "error": 0.000023403181317327437,
+        "order": 2.000155489690686,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 2048,
+        "h": 0.005859375,
+        "levels": null,
+        "error": 0.0000058506377018652245,
+        "order": 2.00003886846403,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 512,
+        "h": 0.0234375,
+        "levels": null,
+        "error": 5.385526602452728e-8,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 1024,
+        "h": 0.01171875,
+        "levels": null,
+        "error": 3.3632909790526355e-9,
+        "order": 4.001141914079014,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 2048,
+        "h": 0.005859375,
+        "levels": null,
+        "error": 2.1017054763206033e-10,
+        "order": 4.000241185016955,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 16,
+        "h": 0.75,
+        "levels": 5,
+        "error": 0.07726153439621353,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 64,
+        "h": 0.1875,
+        "levels": 7,
+        "error": 0.00013116795717316165,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 256,
+        "h": 0.046875,
+        "levels": 9,
+        "error": 1.1443916925202302e-9,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "scenario": 2,
+    "name": "Oscilaciones por viento",
+    "label": "MAL_CONDICIONADO",
+    "stability": [
+      {
+        "method": "RK2",
+        "h": 0.09375,
+        "amp": 1.0000591043324405,
+        "stable": false
+      },
+      {
+        "method": "RK4",
+        "h": 0.09375,
+        "amp": 0.9999059587442984,
+        "stable": true
+      }
+    ],
+    "refinement": [
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 128,
+        "h": 0.09375,
+        "levels": null,
+        "error": 0.19554980431492597,
+        "order": null,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 256,
+        "h": 0.046875,
+        "levels": null,
+        "error": 0.0485793384107176,
+        "order": 2.009121344844153,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK2 (punto medio)",
+        "grid": 512,
+        "h": 0.0234375,
+        "levels": null,
+        "error": 0.01212080493133083,
+        "order": 2.00285733239978,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 128,
+        "h": 0.09375,
+        "levels": null,
+        "error": 0.00033851195286471736,
+        "order": null,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 256,
+        "h": 0.046875,
+        "levels": null,
+        "error": 0.0000211202954734091,
+        "order": 4.002504853007928,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "RK4",
+        "grid": 512,
+        "h": 0.0234375,
+        "levels": null,
+        "error": 0.0000013181394509231836,
+        "order": 4.002055106514073,
+        "roundoff": false,
+        "metric": "Máximo posición en malla"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 1024,
+        "h": 0.01171875,
+        "levels": null,
+        "error": 0.00015963209349223462,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 2048,
+        "h": 0.005859375,
+        "levels": null,
+        "error": 0.00003990705192258304,
+        "order": 2.000035118848877,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Trapecio",
+        "grid": 4096,
+        "h": 0.0029296875,
+        "levels": null,
+        "error": 0.000009976702296299322,
+        "order": 2.000008775318417,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 1024,
+        "h": 0.01171875,
+        "levels": null,
+        "error": 2.0726993454900366e-8,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 2048,
+        "h": 0.005859375,
+        "levels": null,
+        "error": 1.2952661165854806e-9,
+        "order": 4.000190422307299,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Simpson 1/3",
+        "grid": 4096,
+        "h": 0.0029296875,
+        "levels": null,
+        "error": 8.095568659882701e-11,
+        "order": 3.9999723006477534,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 16,
+        "h": 0.75,
+        "levels": 5,
+        "error": 0.9659535224873341,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 64,
+        "h": 0.1875,
+        "levels": 7,
+        "error": 0.0023955534111372856,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      },
+      {
+        "method": "Romberg",
+        "grid": 256,
+        "h": 0.046875,
+        "levels": 9,
+        "error": 1.251074621677617e-8,
+        "order": null,
+        "roundoff": false,
+        "metric": "Error absoluto de integral"
+      }
+    ]
+  }
+]

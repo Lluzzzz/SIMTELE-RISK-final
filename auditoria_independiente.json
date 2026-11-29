@@ -1,0 +1,1329 @@
+{
+  "escenarios": 12,
+  "ejecuciones": 72,
+  "registros": 4621,
+  "controles": 165,
+  "aprobados": 165,
+  "checks": [
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "NORMAL",
+      "magnitud": "Tiempo al evento v=0 (s)",
+      "diferencia": 2.6645352591003757e-15,
+      "limite": 3.0000000000000004e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "NORMAL",
+      "magnitud": "Distancia de frenado (m)",
+      "diferencia": 1.2434497875801753e-14,
+      "limite": 1.2600000000000012e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "NORMAL",
+      "magnitud": "Distancia total (m)",
+      "diferencia": 1.2434497875801753e-14,
+      "limite": 1.5100000000000013e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "NORMAL",
+      "magnitud": "RK2 (punto medio) errores por registro",
+      "diferencia": 0.0,
+      "limite": 1e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "NORMAL",
+      "magnitud": "RK4 errores por registro",
+      "diferencia": 0.0,
+      "limite": 1e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "NORMAL",
+      "magnitud": "Trapecio errores por registro",
+      "diferencia": 0.0,
+      "limite": 1e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "NORMAL",
+      "magnitud": "Simpson 1/3 errores por registro",
+      "diferencia": 0.0,
+      "limite": 1e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "NORMAL",
+      "magnitud": "Romberg errores por registro",
+      "diferencia": 0.0,
+      "limite": 1e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "NORMAL",
+      "magnitud": "Bisección errores por registro",
+      "diferencia": 0.0,
+      "limite": 3e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "NORMAL",
+      "magnitud": "Bisección residuo final independiente",
+      "diferencia": 5.820766091346741e-11,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "NORMAL",
+      "magnitud": "Newton-Raphson errores por registro",
+      "diferencia": 0.0,
+      "limite": 3e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "NORMAL",
+      "magnitud": "Newton-Raphson residuo final independiente",
+      "diferencia": 0.0,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "NORMAL",
+      "magnitud": "Secante errores por registro",
+      "diferencia": 0.0,
+      "limite": 2e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "NORMAL",
+      "magnitud": "Secante residuo final independiente",
+      "diferencia": 0.0,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "ESTRÉS",
+      "magnitud": "Tiempo al evento v=0 (s)",
+      "diferencia": 1.5987211554602254e-14,
+      "limite": 3.999999999999997e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "ESTRÉS",
+      "magnitud": "Distancia de frenado (m)",
+      "diferencia": 9.237055564881302e-14,
+      "limite": 3.509999999999991e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "ESTRÉS",
+      "magnitud": "Distancia total (m)",
+      "diferencia": 9.237055564881302e-14,
+      "limite": 4.349999999999991e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "ESTRÉS",
+      "magnitud": "RK2 (punto medio) errores por registro",
+      "diferencia": 0.0,
+      "limite": 1e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "ESTRÉS",
+      "magnitud": "RK4 errores por registro",
+      "diferencia": 0.0,
+      "limite": 1e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "ESTRÉS",
+      "magnitud": "Trapecio errores por registro",
+      "diferencia": 0.0,
+      "limite": 1e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "ESTRÉS",
+      "magnitud": "Simpson 1/3 errores por registro",
+      "diferencia": 0.0,
+      "limite": 1e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "ESTRÉS",
+      "magnitud": "Romberg errores por registro",
+      "diferencia": 0.0,
+      "limite": 1e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "ESTRÉS",
+      "magnitud": "Bisección errores por registro",
+      "diferencia": 0.0,
+      "limite": 5e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "ESTRÉS",
+      "magnitud": "Bisección residuo final independiente",
+      "diferencia": 8.149037000748649e-11,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "ESTRÉS",
+      "magnitud": "Newton-Raphson errores por registro",
+      "diferencia": 0.0,
+      "limite": 5e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "ESTRÉS",
+      "magnitud": "Newton-Raphson residuo final independiente",
+      "diferencia": 0.0,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "ESTRÉS",
+      "magnitud": "Secante errores por registro",
+      "diferencia": 0.0,
+      "limite": 3e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "ESTRÉS",
+      "magnitud": "Secante residuo final independiente",
+      "diferencia": 0.0,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Tiempo al evento v=0 (s)",
+      "diferencia": 3.552713678800501e-15,
+      "limite": 6.050668441220143e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Distancia de frenado (m)",
+      "diferencia": 1.7763568394002505e-15,
+      "limite": 1.0095949331558784e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Distancia total (m)",
+      "diferencia": 1.7763568394002505e-15,
+      "limite": 1.2595949331558783e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "RK2 (punto medio) errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0173028368949214e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "RK4 errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0000219020893971e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Trapecio errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0208550418716751e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Simpson 1/3 errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0000347201394603e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Romberg errores por registro",
+      "diferencia": 0.0,
+      "limite": 4.163740618369301e-11,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Bisección errores por registro",
+      "diferencia": 0.0,
+      "limite": 9.101336882440288e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Bisección residuo final independiente",
+      "diferencia": 4.715550324350948e-14,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Newton-Raphson errores por registro",
+      "diferencia": 0.0,
+      "limite": 9.101336882440288e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Newton-Raphson residuo final independiente",
+      "diferencia": 2.710505431213761e-20,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Secante errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0103842964492016e-11,
+      "cumple": true
+    },
+    {
+      "caso": "Detención de emergencia",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Secante residuo final independiente",
+      "diferencia": 2.710505431213761e-20,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Solución de referencia por LAPACK",
+      "diferencia": 0.0,
+      "limite": 1.8000000000000002e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Número de condición 2",
+      "diferencia": 8.881784197001252e-16,
+      "limite": 4.514213562373094e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Radio espectral Jacobi",
+      "diferencia": 0.0,
+      "limite": 7.076252185107651e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Radio espectral Gauss-Seidel",
+      "diferencia": 3.885780586188048e-16,
+      "limite": 4.692084061702547e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Raíz positiva por Brent",
+      "diferencia": 7.105427357601002e-15,
+      "limite": 4.882329983125268e-07,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Jacobi residuo relativo final",
+      "diferencia": 3.871252509100904e-17,
+      "limite": 1.000000682153451e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Gauss-Seidel residuo relativo final",
+      "diferencia": 0.0,
+      "limite": 1.000000776289979e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "LU residuo relativo final",
+      "diferencia": 2.4149941218881132e-17,
+      "limite": 1.0000000000010745e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Gradiente conjugado residuo relativo final",
+      "diferencia": 5.400091021804236e-17,
+      "limite": 1.0000000000024028e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Referencia residuo relativo final",
+      "diferencia": 2.4149941218881132e-17,
+      "limite": 1.0000000000010745e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Jacobi errores por registro",
+      "diferencia": 1.1102230246251565e-16,
+      "limite": 2.454303957224899e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Gauss-Seidel errores por registro",
+      "diferencia": 5.551115123125783e-17,
+      "limite": 2.454303957224899e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "LU errores por registro",
+      "diferencia": 0.0,
+      "limite": 2.454303957224899e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Gradiente conjugado errores por registro",
+      "diferencia": 0.0,
+      "limite": 2.454303957224899e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Referencia errores por registro",
+      "diferencia": 0.0,
+      "limite": 2.454303957224899e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Bisección errores por registro",
+      "diferencia": 0.0,
+      "limite": 2.012931993250107e-11,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Bisección residuo final independiente",
+      "diferencia": 1.5103696071605555e-11,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Newton-Raphson errores por registro",
+      "diferencia": 0.0,
+      "limite": 2.012931993250107e-11,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Newton-Raphson residuo final independiente",
+      "diferencia": 0.0,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Secante errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0564659966250537e-11,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "NORMAL",
+      "magnitud": "Secante residuo final independiente",
+      "diferencia": 0.0,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Solución de referencia por LAPACK",
+      "diferencia": 4.440892098500626e-16,
+      "limite": 1.8000000000000006e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Número de condición 2",
+      "diferencia": 1.4210854715202004e-14,
+      "limite": 3.524213562373097e-07,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Radio espectral Jacobi",
+      "diferencia": 1.1102230246251565e-15,
+      "limite": 1.0378021591014994e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Radio espectral Gauss-Seidel",
+      "diferencia": 4.440892098500626e-16,
+      "limite": 9.794728896154323e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Raíz positiva por Brent",
+      "diferencia": 6.934897101018578e-12,
+      "limite": 2.631128874149969e-07,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Jacobi residuo relativo final",
+      "diferencia": 0.0,
+      "limite": 1.0000009473531692e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Gauss-Seidel residuo relativo final",
+      "diferencia": 3.8785487804172547e-16,
+      "limite": 1.0000009136913912e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "LU residuo relativo final",
+      "diferencia": 2.7655847811931614e-16,
+      "limite": 1.0000000000066766e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Gradiente conjugado residuo relativo final",
+      "diferencia": 0.0,
+      "limite": 1.00000000006046e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Referencia residuo relativo final",
+      "diferencia": 2.7655847811931614e-16,
+      "limite": 1.0000000000066766e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Jacobi errores por registro",
+      "diferencia": 2.220446049250313e-16,
+      "limite": 2.454303957224899e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Gauss-Seidel errores por registro",
+      "diferencia": 2.7755575615628914e-17,
+      "limite": 2.454303957224899e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "LU errores por registro",
+      "diferencia": 0.0,
+      "limite": 2.454303957224899e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Gradiente conjugado errores por registro",
+      "diferencia": 1.1102230246251565e-16,
+      "limite": 2.454303957224899e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Referencia errores por registro",
+      "diferencia": 0.0,
+      "limite": 2.454303957224899e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Bisección errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.11245154965971e-11,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Bisección residuo final independiente",
+      "diferencia": 1.4253764835103766e-11,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Newton-Raphson errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.11245154965971e-11,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Newton-Raphson residuo final independiente",
+      "diferencia": 0.0,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Secante errores por registro",
+      "diferencia": 0.0,
+      "limite": 6.0622577482985484e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "ESTRÉS",
+      "magnitud": "Secante residuo final independiente",
+      "diferencia": 0.0,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Solución de referencia por LAPACK",
+      "diferencia": 2.9724445127499166e-11,
+      "limite": 1.7999999999702757e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Número de condición 2",
+      "diferencia": 0.0003609512932598591,
+      "limite": 0.03414214662734046,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Radio espectral Jacobi",
+      "diferencia": 1.1102230246251565e-16,
+      "limite": 1.099999333333815e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Radio espectral Gauss-Seidel",
+      "diferencia": 0.0,
+      "limite": 1.0999986666680743e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Raíz positiva por Brent",
+      "diferencia": 1.0873435485336813e-10,
+      "limite": 6.280339887492548e-07,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Jacobi residuo relativo final",
+      "diferencia": 0.0,
+      "limite": 7.449586999467377e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Gauss-Seidel residuo relativo final",
+      "diferencia": 1.8590679126337384e-17,
+      "limite": 1.2283141323673215e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "LU residuo relativo final",
+      "diferencia": 1.5700901032183137e-15,
+      "limite": 1.0000000000471026e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Gradiente conjugado residuo relativo final",
+      "diferencia": 0.0,
+      "limite": 1.0000004400231804e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Referencia residuo relativo final",
+      "diferencia": 1.5700901032183137e-15,
+      "limite": 1.0000000000471026e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Jacobi errores por registro",
+      "diferencia": 2.220446049250313e-16,
+      "limite": 2.454303957224899e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Gauss-Seidel errores por registro",
+      "diferencia": 2.220446049250313e-16,
+      "limite": 2.454303957224899e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "LU errores por registro",
+      "diferencia": 0.0,
+      "limite": 2.454303957224899e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Gradiente conjugado errores por registro",
+      "diferencia": 0.0,
+      "limite": 2.454303957224899e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Referencia errores por registro",
+      "diferencia": 0.0,
+      "limite": 2.454303957224899e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Bisección errores por registro",
+      "diferencia": 0.0,
+      "limite": 2.5721359550013678e-11,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Bisección residuo final independiente",
+      "diferencia": 2.7755575615628914e-17,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Newton-Raphson errores por registro",
+      "diferencia": 0.0,
+      "limite": 2.5721359550013678e-11,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Newton-Raphson residuo final independiente",
+      "diferencia": 0.0,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Secante errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.3360679775006844e-11,
+      "cumple": true
+    },
+    {
+      "caso": "Deterioro mecánico",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Secante residuo final independiente",
+      "diferencia": 0.0,
+      "limite": 1.001e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "NORMAL",
+      "magnitud": "Trayectoria analítica vs DOP853 (m)",
+      "diferencia": 3.9190872769268026e-14,
+      "limite": 1.1000000000000001e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "NORMAL",
+      "magnitud": "Integral acumulada independiente (m² s)",
+      "diferencia": 2.862293735361732e-17,
+      "limite": 1.0072496157190735e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "NORMAL",
+      "magnitud": "Amplitud máxima sobre misma malla (m)",
+      "diferencia": 0.0,
+      "limite": 2.0000000000000003e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "NORMAL",
+      "magnitud": "RK2 (punto medio) errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.001117677948049e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "NORMAL",
+      "magnitud": "RK4 errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.000001959677648e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "NORMAL",
+      "magnitud": "Trapecio errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0000000064279438e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "NORMAL",
+      "magnitud": "Simpson 1/3 errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0000000288584425e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "NORMAL",
+      "magnitud": "Romberg errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0527506397419257e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "ESTRÉS",
+      "magnitud": "Trayectoria analítica vs DOP853 (m)",
+      "diferencia": 3.645972412869014e-13,
+      "limite": 2.102829594133282e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "ESTRÉS",
+      "magnitud": "Integral acumulada independiente (m² s)",
+      "diferencia": 3.19300141882195e-13,
+      "limite": 4.899437248756701e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "ESTRÉS",
+      "magnitud": "Amplitud máxima sobre misma malla (m)",
+      "diferencia": 3.441691376337985e-14,
+      "limite": 1.2028295941332823e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "ESTRÉS",
+      "magnitud": "RK2 (punto medio) errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.197197963040676e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "ESTRÉS",
+      "magnitud": "RK4 errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0013820278487025e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "ESTRÉS",
+      "magnitud": "Trapecio errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.006046844057018e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "ESTRÉS",
+      "magnitud": "Simpson 1/3 errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0002361796530846e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "ESTRÉS",
+      "magnitud": "Romberg errores por registro",
+      "diferencia": 0.0,
+      "limite": 3.3174408298853963e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Trayectoria analítica vs DOP853 (m)",
+      "diferencia": 8.72635297355373e-13,
+      "limite": 3.6338014317173324e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Integral acumulada independiente (m² s)",
+      "diferencia": 2.0161650127192843e-12,
+      "limite": 1.6337007609210843e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Amplitud máxima sobre misma malla (m)",
+      "diferencia": 2.6645352591003757e-14,
+      "limite": 2.7338014317173326e-09,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "RK2 (punto medio) errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.1955498043149258e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "RK4 errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0003385119528648e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Trapecio errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0102374077369002e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Simpson 1/3 errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0000862128280872e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Oscilaciones por viento",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Romberg errores por registro",
+      "diferencia": 0.0,
+      "limite": 5.571759218273532e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "NORMAL",
+      "magnitud": "Lagrange reconstrucción independiente",
+      "diferencia": 8.881784197001252e-16,
+      "limite": 1.999998322690261e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "NORMAL",
+      "magnitud": "Lagrange RMSE",
+      "diferencia": 7.320058730171664e-18,
+      "limite": 1.0000090076447828e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "NORMAL",
+      "magnitud": "Newton (diferencias divididas) reconstrucción independiente",
+      "diferencia": 3.0531133177191805e-16,
+      "limite": 1.999998322690261e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "NORMAL",
+      "magnitud": "Newton (diferencias divididas) RMSE",
+      "diferencia": 1.0264345254827612e-17,
+      "limite": 1.0000090076447828e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "NORMAL",
+      "magnitud": "Spline cúbico natural reconstrucción independiente",
+      "diferencia": 2.220446049250313e-16,
+      "limite": 1.999888938804295e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "NORMAL",
+      "magnitud": "Spline cúbico natural RMSE",
+      "diferencia": 7.853689486941873e-18,
+      "limite": 1.0000505659261612e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "NORMAL",
+      "magnitud": "Lagrange errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0000243691383049e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "NORMAL",
+      "magnitud": "Lagrange RMSE desde tabla",
+      "diferencia": 1.6940658945086007e-21,
+      "limite": 1.0000900764478275e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "NORMAL",
+      "magnitud": "Newton (diferencias divididas) errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0000243691383049e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "NORMAL",
+      "magnitud": "Newton (diferencias divididas) RMSE desde tabla",
+      "diferencia": 0.0,
+      "limite": 1.0000900764478274e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "NORMAL",
+      "magnitud": "Spline cúbico natural errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.000111061195705e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "NORMAL",
+      "magnitud": "Spline cúbico natural RMSE desde tabla",
+      "diferencia": 6.776263578034403e-21,
+      "limite": 1.000505659261612e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "ESTRÉS",
+      "magnitud": "Lagrange reconstrucción independiente",
+      "diferencia": 3.552713678800501e-15,
+      "limite": 1.982000884434893e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "ESTRÉS",
+      "magnitud": "Lagrange RMSE",
+      "diferencia": 8.326672684688674e-17,
+      "limite": 1.0245665611189253e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "ESTRÉS",
+      "magnitud": "Newton (diferencias divididas) reconstrucción independiente",
+      "diferencia": 5.190292640122607e-15,
+      "limite": 1.982000884434893e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "ESTRÉS",
+      "magnitud": "Newton (diferencias divididas) RMSE",
+      "diferencia": 3.157196726277789e-16,
+      "limite": 1.0245665611189253e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "ESTRÉS",
+      "magnitud": "Spline cúbico natural reconstrucción independiente",
+      "diferencia": 2.220446049250313e-16,
+      "limite": 1.9824453983535835e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "ESTRÉS",
+      "magnitud": "Spline cúbico natural RMSE",
+      "diferencia": 8.673617379884035e-18,
+      "limite": 1.0124778339732178e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "ESTRÉS",
+      "magnitud": "Lagrange errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.062374723462605e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "ESTRÉS",
+      "magnitud": "Lagrange RMSE desde tabla",
+      "diferencia": 0.0,
+      "limite": 1.245665611189253e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "ESTRÉS",
+      "magnitud": "Newton (diferencias divididas) errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0623747234626054e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "ESTRÉS",
+      "magnitud": "Newton (diferencias divididas) RMSE desde tabla",
+      "diferencia": 0.0,
+      "limite": 1.2456656111892553e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "ESTRÉS",
+      "magnitud": "Spline cúbico natural errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.0199044208624766e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "ESTRÉS",
+      "magnitud": "Spline cúbico natural RMSE desde tabla",
+      "diferencia": 0.0,
+      "limite": 1.1247783397321778e-10,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Lagrange reconstrucción independiente",
+      "diferencia": 3.055902197957039e-10,
+      "limite": 0.0003336283079745912,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Lagrange RMSE",
+      "diferencia": 6.366462912410498e-11,
+      "limite": 0.00014372719489326083,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Newton (diferencias divididas) reconstrucción independiente",
+      "diferencia": 9.458744898438454e-11,
+      "limite": 0.0003336283079745912,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Newton (diferencias divididas) RMSE",
+      "diferencia": 1.0913936421275139e-11,
+      "limite": 0.00014372719489326083,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Spline cúbico natural reconstrucción independiente",
+      "diferencia": 2.220446049250313e-16,
+      "limite": 1.9961655445868445e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Spline cúbico natural RMSE",
+      "diferencia": 1.734723475976807e-17,
+      "limite": 1.0191615176766006e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Lagrange errores por registro",
+      "diferencia": 0.0,
+      "limite": 3.336247061973449e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Lagrange RMSE desde tabla",
+      "diferencia": 0.0,
+      "limite": 1.4371819489326148e-05,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Newton (diferencias divididas) errores por registro",
+      "diferencia": 0.0,
+      "limite": 3.336247061973422e-08,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Newton (diferencias divididas) RMSE desde tabla",
+      "diferencia": 1.8189894035458565e-12,
+      "limite": 1.4371819489326072e-05,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Spline cúbico natural errores por registro",
+      "diferencia": 0.0,
+      "limite": 1.037934453377159e-12,
+      "cumple": true
+    },
+    {
+      "caso": "Reconstrucción de sensores",
+      "escenario": "MAL_CONDICIONADO",
+      "magnitud": "Spline cúbico natural RMSE desde tabla",
+      "diferencia": 0.0,
+      "limite": 1.191615176766007e-10,
+      "cumple": true
+    }
+  ]
+}

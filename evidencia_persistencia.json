@@ -1,0 +1,15 @@
+{
+  "simulaciones_guardadas_y_recuperadas": 12,
+  "coincidencia_exacta": true,
+  "conteos": {
+    "caso_estudio": 4,
+    "escenario": 12,
+    "simulacion": 12,
+    "ejecucion_metodo": 72,
+    "iteracion_resultado": 4621,
+    "resultado_resumen": 72
+  },
+  "prueba": "Conexiones cerradas y abiertas de nuevo; payload completo comparado.",
+  "relanzamiento_desde_parametros_recuperados": "12/12, coincidencia exacta",
+  "integridad_referencial": "Sin infracciones"
+}

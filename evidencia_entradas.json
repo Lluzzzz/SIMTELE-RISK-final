@@ -1,0 +1,31 @@
+{
+  "escenarios": 12,
+  "procedimientos": 72,
+  "personalizados": [
+    {
+      "caso": 0,
+      "entrada": "v0",
+      "valor": 6,
+      "resultado": 6
+    },
+    {
+      "caso": 1,
+      "entrada": "alpha",
+      "valor": 0.006,
+      "resultado": 41.4142842854285
+    },
+    {
+      "caso": 2,
+      "entrada": "F",
+      "valor": 250,
+      "resultado": 0.30828452893828917
+    },
+    {
+      "caso": 3,
+      "entrada": "noise",
+      "valor": 0.015,
+      "resultado": 8
+    }
+  ],
+  "invalidos": 4
+}

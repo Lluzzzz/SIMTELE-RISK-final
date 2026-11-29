@@ -1,0 +1,4637 @@
+{
+  "base": [
+    {
+      "name": "Detención de emergencia",
+      "label": "NORMAL",
+      "params": {
+        "v0": 5,
+        "a": 1,
+        "tr": 0.5,
+        "k": 0,
+        "n": 32
+      },
+      "info": {
+        "tiempo_frenado_s": 5,
+        "distancia_frenado_m": 12.5,
+        "distancia_total_m": 15,
+        "tiempo_total_s": 5.5
+      },
+      "sensitivity": {
+        "input": "a +1%",
+        "change": 0.00990099009900991,
+        "amplification": 0.990099009900991,
+        "rootSlope": 1,
+        "absoluteRootSensitivity": 1
+      },
+      "runs": [
+        {
+          "method": "RK2 (punto medio)",
+          "group": "EDO",
+          "value": 12.5,
+          "ref": 12.5,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": null,
+          "records": 33,
+          "converged": true,
+          "maxError": 0
+        },
+        {
+          "method": "RK4",
+          "group": "EDO",
+          "value": 12.5,
+          "ref": 12.5,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": null,
+          "records": 33,
+          "converged": true,
+          "maxError": 0
+        },
+        {
+          "method": "Trapecio",
+          "group": "Integración",
+          "value": 12.5,
+          "ref": 12.5,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": null,
+          "records": 4,
+          "converged": true
+        },
+        {
+          "method": "Simpson 1/3",
+          "group": "Integración",
+          "value": 12.5,
+          "ref": 12.5,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": null,
+          "records": 4,
+          "converged": true
+        },
+        {
+          "method": "Romberg",
+          "group": "Integración",
+          "value": 12.5,
+          "ref": 12.5,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": null,
+          "records": 7,
+          "converged": true
+        },
+        {
+          "method": "Bisección",
+          "group": "Raíces",
+          "value": 5.000000000058208,
+          "ref": 5,
+          "abs": 5.820766091346741e-11,
+          "rel": 1.1641532182693482e-11,
+          "pct": 1.1641532182693481e-9,
+          "residual": 5.820766091346741e-11,
+          "records": 35,
+          "converged": true
+        },
+        {
+          "method": "Newton-Raphson",
+          "group": "Raíces",
+          "value": 5,
+          "ref": 5,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": 0,
+          "records": 2,
+          "converged": true
+        },
+        {
+          "method": "Secante",
+          "group": "Raíces",
+          "value": 5,
+          "ref": 5,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": 0,
+          "records": 2,
+          "converged": true
+        }
+      ]
+    },
+    {
+      "name": "Detención de emergencia",
+      "label": "ESTRÉS",
+      "params": {
+        "v0": 7,
+        "a": 0.7,
+        "tr": 1.2,
+        "k": 0,
+        "n": 16
+      },
+      "info": {
+        "tiempo_frenado_s": 10,
+        "distancia_frenado_m": 35,
+        "distancia_total_m": 43.4,
+        "tiempo_total_s": 11.2
+      },
+      "sensitivity": {
+        "input": "a +1%",
+        "change": 0.00990099009900991,
+        "amplification": 0.990099009900991,
+        "rootSlope": 0.7,
+        "absoluteRootSensitivity": 1.4285714285714286
+      },
+      "runs": [
+        {
+          "method": "RK2 (punto medio)",
+          "group": "EDO",
+          "value": 35,
+          "ref": 35,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": null,
+          "records": 17,
+          "converged": true,
+          "maxError": 0
+        },
+        {
+          "method": "RK4",
+          "group": "EDO",
+          "value": 35,
+          "ref": 35,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": null,
+          "records": 17,
+          "converged": true,
+          "maxError": 0
+        },
+        {
+          "method": "Trapecio",
+          "group": "Integración",
+          "value": 35,
+          "ref": 35,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": null,
+          "records": 4,
+          "converged": true
+        },
+        {
+          "method": "Simpson 1/3",
+          "group": "Integración",
+          "value": 35,
+          "ref": 35,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": null,
+          "records": 4,
+          "converged": true
+        },
+        {
+          "method": "Romberg",
+          "group": "Integración",
+          "value": 35,
+          "ref": 35,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": null,
+          "records": 7,
+          "converged": true
+        },
+        {
+          "method": "Bisección",
+          "group": "Raíces",
+          "value": 10.000000000116415,
+          "ref": 10,
+          "abs": 1.1641532182693481e-10,
+          "rel": 1.1641532182693482e-11,
+          "pct": 1.1641532182693481e-9,
+          "residual": 8.149037000748649e-11,
+          "records": 35,
+          "converged": true
+        },
+        {
+          "method": "Newton-Raphson",
+          "group": "Raíces",
+          "value": 10,
+          "ref": 10,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": 0,
+          "records": 2,
+          "converged": true
+        },
+        {
+          "method": "Secante",
+          "group": "Raíces",
+          "value": 10,
+          "ref": 10,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": 0,
+          "records": 3,
+          "converged": true
+        }
+      ]
+    },
+    {
+      "name": "Detención de emergencia",
+      "label": "MAL_CONDICIONADO",
+      "params": {
+        "v0": 5,
+        "a": 0.0001,
+        "tr": 0.5,
+        "k": 0.5,
+        "n": 64
+      },
+      "info": {
+        "tiempo_frenado_s": 20.25334220610072,
+        "distancia_frenado_m": 9.995949331558782,
+        "distancia_total_m": 12.495949331558782,
+        "tiempo_total_s": 20.75334220610072
+      },
+      "sensitivity": {
+        "input": "a +1%",
+        "change": 0.00098254705499916,
+        "amplification": 0.098254705499916,
+        "rootSlope": 0.0001,
+        "absoluteRootSensitivity": 10000
+      },
+      "runs": [
+        {
+          "method": "RK2 (punto medio)",
+          "group": "EDO",
+          "value": 9.995929837513536,
+          "ref": 9.995949331558782,
+          "abs": 0.00001949404524559384,
+          "rel": 0.0000019501944836843137,
+          "pct": 0.00019501944836843136,
+          "residual": null,
+          "records": 65,
+          "converged": true,
+          "maxError": 0.017302836894921292
+        },
+        {
+          "method": "RK4",
+          "group": "EDO",
+          "value": 9.99594930741099,
+          "ref": 9.995949331558782,
+          "abs": 2.4147791322093326e-8,
+          "rel": 2.4157576755471295e-9,
+          "pct": 2.4157576755471295e-7,
+          "residual": null,
+          "records": 65,
+          "converged": true,
+          "maxError": 0.00002190208939722993
+        },
+        {
+          "method": "Trapecio",
+          "group": "Integración",
+          "value": 9.99627532541145,
+          "ref": 9.995949331558782,
+          "abs": 0.00032599385266784964,
+          "rel": 0.00003261259554794219,
+          "pct": 0.003261259554794219,
+          "residual": null,
+          "records": 4,
+          "converged": true
+        },
+        {
+          "method": "Simpson 1/3",
+          "group": "Integración",
+          "value": 9.995949340060255,
+          "ref": 9.995949331558782,
+          "abs": 8.501473303113016e-9,
+          "rel": 8.504918363554055e-10,
+          "pct": 8.504918363554054e-8,
+          "residual": null,
+          "records": 4,
+          "converged": true
+        },
+        {
+          "method": "Romberg",
+          "group": "Integración",
+          "value": 9.995949332057853,
+          "ref": 9.995949331558782,
+          "abs": 4.990710067431792e-10,
+          "rel": 4.992732457812022e-11,
+          "pct": 4.992732457812022e-9,
+          "residual": null,
+          "records": 7,
+          "converged": true
+        },
+        {
+          "method": "Bisección",
+          "group": "Raíces",
+          "value": 20.253342205629163,
+          "ref": 20.25334220610072,
+          "abs": 4.715552393008693e-10,
+          "rel": 2.328283571680467e-11,
+          "pct": 2.328283571680467e-9,
+          "residual": 4.715550324350948e-14,
+          "records": 34,
+          "converged": true
+        },
+        {
+          "method": "Newton-Raphson",
+          "group": "Raíces",
+          "value": 20.25334220610072,
+          "ref": 20.25334220610072,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": 2.710505431213761e-20,
+          "records": 10,
+          "converged": true
+        },
+        {
+          "method": "Secante",
+          "group": "Raíces",
+          "value": 20.25334220610072,
+          "ref": 20.25334220610072,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": 2.710505431213761e-20,
+          "records": 22,
+          "converged": true
+        }
+      ]
+    },
+    {
+      "name": "Deterioro mecánico",
+      "label": "NORMAL",
+      "params": {
+        "q": 1,
+        "D0": 0.08,
+        "alpha": 0.004,
+        "beta": 0.0001,
+        "umbral": 0.5
+      },
+      "info": {
+        "dias_al_umbral": 47.82329983125268,
+        "indicador_inicial": 0.08,
+        "umbral": 0.5,
+        "condicion": 4.414213562373095,
+        "rho_J": 0.6076252185107651,
+        "rho_GS": 0.3692084061702551
+      },
+      "sensitivity": {
+        "input": "b + 10⁻⁵ por componente",
+        "change": 0.00001375228328323531,
+        "amplification": 1.004717007293004,
+        "condition": 4.414213562373095,
+        "rootSlope": 0.013564659966250538
+      },
+      "runs": [
+        {
+          "method": "Jacobi",
+          "group": "Sistemas lineales",
+          "value": 0.7999999999574983,
+          "ref": 0.8,
+          "abs": 9.598546629227309e-11,
+          "rel": 6.60009661772718e-11,
+          "pct": 6.60009661772718e-9,
+          "residual": 6.821530638937205e-11,
+          "records": 48,
+          "converged": true
+        },
+        {
+          "method": "Gauss-Seidel",
+          "group": "Sistemas lineales",
+          "value": 0.7999999999256286,
+          "ref": 0.8,
+          "abs": 9.969382789349915e-11,
+          "rel": 6.855088814014837e-11,
+          "pct": 6.855088814014836e-9,
+          "residual": 7.762899791450074e-11,
+          "records": 25,
+          "converged": true
+        },
+        {
+          "method": "LU",
+          "group": "Sistemas lineales",
+          "value": 0.8,
+          "ref": 0.8,
+          "abs": 1.5700924586837752e-16,
+          "rel": 1.0796178136514349e-16,
+          "pct": 1.079617813651435e-14,
+          "residual": 1.3160485696110942e-16,
+          "records": 2,
+          "converged": true
+        },
+        {
+          "method": "Gradiente conjugado",
+          "group": "Sistemas lineales",
+          "value": 0.7999999999999999,
+          "ref": 0.8,
+          "abs": 1.9229626863835638e-16,
+          "rel": 1.322256380332595e-16,
+          "pct": 1.3222563803325951e-14,
+          "residual": 2.9427740633417707e-16,
+          "records": 4,
+          "converged": true
+        },
+        {
+          "method": "Referencia",
+          "group": "Sistemas lineales",
+          "value": 0.8,
+          "ref": 0.8,
+          "abs": 1.5700924586837752e-16,
+          "rel": 1.0796178136514349e-16,
+          "pct": 1.079617813651435e-14,
+          "residual": 1.3160485696110942e-16,
+          "records": 2,
+          "converged": true
+        },
+        {
+          "method": "Bisección",
+          "group": "Raíces",
+          "value": 47.82329983013922,
+          "ref": 47.82329983125268,
+          "abs": 1.1134630995002226e-9,
+          "rel": 2.328285800915333e-11,
+          "pct": 2.328285800915333e-9,
+          "residual": 1.5103696071605555e-11,
+          "records": 34,
+          "converged": true
+        },
+        {
+          "method": "Newton-Raphson",
+          "group": "Raíces",
+          "value": 47.82329983125268,
+          "ref": 47.82329983125268,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": 0,
+          "records": 6,
+          "converged": true
+        },
+        {
+          "method": "Secante",
+          "group": "Raíces",
+          "value": 47.82329983125268,
+          "ref": 47.82329983125268,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": 0,
+          "records": 7,
+          "converged": true
+        }
+      ]
+    },
+    {
+      "name": "Deterioro mecánico",
+      "label": "ESTRÉS",
+      "params": {
+        "q": 0.1,
+        "D0": 0.08,
+        "alpha": 0.009,
+        "beta": 0.0003,
+        "umbral": 0.5
+      },
+      "info": {
+        "dias_al_umbral": 25.31128874149275,
+        "indicador_inicial": 0.08,
+        "umbral": 0.5,
+        "condicion": 35.14213562373095,
+        "rho_J": 0.9378021591014982,
+        "rho_GS": 0.8794728896154318
+      },
+      "sensitivity": {
+        "input": "b + 10⁻⁵ por componente",
+        "change": 0.00013752283283513953,
+        "amplification": 1.1433847144391065,
+        "condition": 35.14213562373095,
+        "rootSlope": 0.024186773244895647
+      },
+      "runs": [
+        {
+          "method": "Jacobi",
+          "group": "Sistemas lineales",
+          "value": 0.7999999999317606,
+          "ref": 0.8,
+          "abs": 1.403402649123031e-10,
+          "rel": 9.649995395742459e-11,
+          "pct": 9.649995395742459e-9,
+          "residual": 9.473531691449574e-11,
+          "records": 360,
+          "converged": true
+        },
+        {
+          "method": "Gauss-Seidel",
+          "group": "Sistemas lineales",
+          "value": 0.7999999999290174,
+          "ref": 0.8,
+          "abs": 1.316388929138215e-10,
+          "rel": 9.05167673235344e-11,
+          "pct": 9.051676732353441e-9,
+          "residual": 9.13687512776494e-11,
+          "records": 181,
+          "converged": true
+        },
+        {
+          "method": "LU",
+          "group": "Sistemas lineales",
+          "value": 0.8000000000000005,
+          "ref": 0.8,
+          "abs": 7.850462293418876e-16,
+          "rel": 5.398089068257175e-16,
+          "pct": 5.398089068257174e-14,
+          "residual": 9.442297067842318e-16,
+          "records": 2,
+          "converged": true
+        },
+        {
+          "method": "Gradiente conjugado",
+          "group": "Sistemas lineales",
+          "value": 0.8000000000000005,
+          "ref": 0.8,
+          "abs": 1.3732700395566711e-15,
+          "rel": 9.442799304329362e-16,
+          "pct": 9.442799304329362e-14,
+          "residual": 6.046020121214227e-15,
+          "records": 4,
+          "converged": true
+        },
+        {
+          "method": "Referencia",
+          "group": "Sistemas lineales",
+          "value": 0.8000000000000005,
+          "ref": 0.8,
+          "abs": 7.850462293418876e-16,
+          "rel": 5.398089068257175e-16,
+          "pct": 5.398089068257174e-14,
+          "residual": 9.442297067842318e-16,
+          "records": 2,
+          "converged": true
+        },
+        {
+          "method": "Bisección",
+          "group": "Raíces",
+          "value": 25.31128874090343,
+          "ref": 25.31128874149275,
+          "abs": 5.893205923257483e-10,
+          "rel": 2.3282915316740713e-11,
+          "pct": 2.3282915316740713e-9,
+          "residual": 1.4253820346254997e-11,
+          "records": 34,
+          "converged": true
+        },
+        {
+          "method": "Newton-Raphson",
+          "group": "Raíces",
+          "value": 25.31128874149275,
+          "ref": 25.31128874149275,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": 0,
+          "records": 6,
+          "converged": true
+        },
+        {
+          "method": "Secante",
+          "group": "Raíces",
+          "value": 25.31128874149275,
+          "ref": 25.31128874149275,
+          "abs": 0,
+          "rel": 0,
+          "pct": 0,
+          "residual": 0,
+          "records": 7,
+          "converged": true
+        }
+      ]
+    },
+    {
+      "name": "Deterioro mecánico",
+      "label": "MAL_CONDICIONADO",
+      "params": {
+        "q": 0.000001,
+        "D0": 0.08,
+        "alpha": 1e-8,
+        "beta": 1e-10,
+        "umbral": 0.080001
+      },
+      "info": {
+        "dias_al_umbral": 61.803398875034205,
+        "indicador_inicial": 0.08,
+        "umbral": 0.080001,
+        "condicion": 3414214.562373095,
+        "rho_J": 0.9999993333338149,
+        "rho_GS": 0.9999986666680741
+      },
+      "sensitivity": {
+        "input": "b + 10⁻⁵ por componente",
+        "change": 13.752283282196199,
+        "amplification": 48621.7367709211,
+        "condition": 3414214.562373095,
+        "rootSlope": 2.2360679775006842e-8
+      },
+      "runs": [
+        {
+          "method": "Jacobi",
+          "group": "Sistemas lineales",
+          "value": 0.06715555159181712,
+          "ref": 0.8,
+          "abs": 1.4491292938811189,
+          "rel": 0.9964418281899925,
+          "pct": 99.64418281899924,
+          "residual": 0.7448586999467377,
+          "records": 1001,
+          "converged": false
+        },
+        {
+          "method": "Gauss-Seidel",
+          "group": "Sistemas lineales",
+          "value": 0.10093196202414159,
+          "ref": 0.8,
+          "abs": 1.3981349108399965,
+          "rel": 0.9613773681176774,
+          "pct": 96.13773681176774,
+          "residual": 0.000022831413236713564,
+          "records": 1001,
+          "converged": false
+        },
+        {
+          "method": "LU",
+          "group": "Sistemas lineales",
+          "value": 0.7999999999708566,
+          "ref": 0.8,
+          "abs": 5.828693083742564e-11,
+          "rel": 4.0078919229958435e-11,
+          "pct": 4.007891922995843e-9,
+          "residual": 3.1401802064366274e-15,
+          "records": 2,
+          "converged": true
+        },
+        {
+          "method": "Gradiente conjugado",
+          "group": "Sistemas lineales",
+          "value": 0.8000000000021018,
+          "ref": 0.8,
+          "abs": 5.798215576658336e-12,
+          "rel": 3.986935157436059e-12,
+          "pct": 3.9869351574360594e-10,
+          "residual": 4.4002318045968285e-11,
+          "records": 6,
+          "converged": true
+        },
+        {
+          "method": "Referencia",
+          "group": "Sistemas lineales",
+          "value": 0.7999999999708566,
+          "ref": 0.8,
+          "abs": 5.828693083742564e-11,
+          "rel": 4.0078919229958435e-11,
+          "pct": 4.007891922995843e-9,
+          "residual": 3.1401802064366274e-15,
+          "records": 2,
+          "converged": true
+        },
+        {
+          "method": "Bisección",
+          "group": "Raíces",
+          "value": 61.80339887359523,
+          "ref": 61.803398875034205,
+          "abs": 1.4389769376066397e-9,
+          "rel": 2.3283135940730952e-11,
+          "pct": 2.328313594073095e-9,
+          "residual": 2.7755575615628914e-17,
+          "records": 34,
+          "converged": true
+        },
+        {
+          "method": "Newton-Raphson",
+          "group": "Raíces",
+          "value": 61.803398875157455,
+          "ref": 61.803398875034205,
+          "abs": 1.2325074294494698e-10,
+          "rel": 1.9942389122345622e-12,
+          "pct": 1.9942389122345622e-10,
+          "residual": 0,
+          "records": 5,
+          "converged": true
+        },
+        {
+          "method": "Secante",
+          "group": "Raíces",
+          "value": 61.80339887453528,
+          "ref": 61.803398875034205,
+          "abs": 4.989217927686695e-10,
+          "rel": 8.072724184271547e-12,
+          "pct": 8.072724184271547e-10,
+          "residual": 0,
+          "records": 6,
+          "converged": true
+        }
+      ]
+    },
+    {
+      "name": "Oscilaciones por viento",
+      "label": "NORMAL",
+      "params": {
+        "m": 500,
+        "c": 400,
+        "k": 2000,
+        "F": 0,
+        "w": 2,
+        "x0": 0.1,
+        "v0": 0,
+        "T": 12,
+        "n": 128
+      },
+      "info": {
+        "amplitud_max_muestreada_m": 0.1,
+        "integral_m2_s": 0.007249615719073507,
+        "control_referencia": 2.931682674400804e-16,
+        "amplitud_estacionaria_m": 0
+      },
+      "sensitivity": {
+        "input": "k +0,01% (ganancia estacionaria)",
+        "change": 3.12499985957726e-8,
+        "amplification": 0.000312499985957726
+      },
+      "runs": [
+        {
+          "method": "RK2 (punto medio)",
+          "group": "EDO",
+          "value": -0.00009345227576441827,
+          "ref": -0.00020634154504701514,
+          "abs": 0.00011288926928259687,
+          "rel": 0.5470990791353962,
+          "pct": 54.709907913539624,
+          "residual": null,
+          "records": 129,
+          "converged": true,
+          "maxError": 0.0011176779480490708
+        },
+        {
+          "method": "RK4",
+          "group": "EDO",
+          "value": -0.00020651766793164535,
+          "ref": -0.00020634154504701514,
+          "abs": 1.761228846302123e-7,
+          "rel": 0.0008535502852325863,
+          "pct": 0.08535502852325863,
+          "residual": null,
+          "records": 129,
+          "converged": true,
+          "maxError": 0.0000019596776480584888
+        },
+        {
+          "method": "Trapecio",
+          "group": "Integración",
+          "value": 0.007249615712824986,
+          "ref": 0.007249615719073507,
+          "abs": 6.2485216653640485e-12,
+          "rel": 8.619107422376041e-10,
+          "pct": 8.61910742237604e-8,
+          "residual": null,
+          "records": 4,
+          "converged": true
+        },
+        {
+          "method": "Simpson 1/3",
+          "group": "Integración",
+          "value": 0.007249615712362367,
+          "ref": 0.007249615719073507,
+          "abs": 6.711140324022757e-12,
+          "rel": 9.257235947508172e-10,
+          "pct": 9.257235947508172e-8,
+          "residual": null,
+          "records": 4,
+          "converged": true
+        },
+        {
+          "method": "Romberg",
+          "group": "Integración",
+          "value": 0.0072477727257234835,
+          "ref": 0.007249615719073507,
+          "abs": 0.0000018429933500239276,
+          "rel": 0.00025421945402913853,
+          "pct": 0.025421945402913853,
+          "residual": null,
+          "records": 7,
+          "converged": true
+        }
+      ]
+    },
+    {
+      "name": "Oscilaciones por viento",
+      "label": "ESTRÉS",
+      "params": {
+        "m": 500,
+        "c": 200,
+        "k": 2000,
+        "F": 500,
+        "w": 2,
+        "x0": 0.1,
+        "v0": 0,
+        "T": 12,
+        "n": 64
+      },
+      "info": {
+        "amplitud_max_muestreada_m": 1.1028295941332478,
+        "integral_m2_s": 3.8994372487570206,
+        "control_referencia": 6.927791673660977e-14,
+        "amplitud_estacionaria_m": 1.25
+      },
+      "sensitivity": {
+        "input": "k +0,01% (ganancia estacionaria)",
+        "change": 1.249999765154386e-7,
+        "amplification": 0.001249999765154386
+      },
+      "runs": [
+        {
+          "method": "RK2 (punto medio)",
+          "group": "EDO",
+          "value": -0.698450065908533,
+          "ref": -0.5036527273945187,
+          "abs": 0.19479733851401426,
+          "rel": 0.38676915247085836,
+          "pct": 38.67691524708584,
+          "residual": null,
+          "records": 65,
+          "converged": true,
+          "maxError": 0.19719796304067613
+        },
+        {
+          "method": "RK4",
+          "group": "EDO",
+          "value": -0.5023267162823009,
+          "ref": -0.5036527273945187,
+          "abs": 0.001326011112217862,
+          "rel": 0.0026327885070285295,
+          "pct": 0.26327885070285295,
+          "residual": null,
+          "records": 65,
+          "converged": true,
+          "maxError": 0.0013820278487025328
+        },
+        {
+          "method": "Trapecio",
+          "group": "Integración",
+          "value": 3.899530871572155,
+          "ref": 3.8994372487570206,
+          "abs": 0.0000936228151342533,
+          "rel": 0.00002400931446302832,
+          "pct": 0.002400931446302832,
+          "residual": null,
+          "records": 4,
+          "converged": true
+        },
+        {
+          "method": "Simpson 1/3",
+          "group": "Integración",
+          "value": 3.8994371949017546,
+          "ref": 3.8994372487570206,
+          "abs": 5.385526602452728e-8,
+          "rel": 1.381103543638101e-8,
+          "pct": 0.0000013811035436381009,
+          "residual": null,
+          "records": 4,
+          "converged": true
+        },
+        {
+          "method": "Romberg",
+          "group": "Integración",
+          "value": 3.8995684167141937,
+          "ref": 3.8994372487570206,
+          "abs": 0.00013116795717316165,
+          "rel": 0.000033637663284611795,
+          "pct": 0.0033637663284611795,
+          "residual": null,
+          "records": 7,
+          "converged": true
+        }
+      ]
+    },
+    {
+      "name": "Oscilaciones por viento",
+      "label": "MAL_CONDICIONADO",
+      "params": {
+        "m": 500,
+        "c": 1,
+        "k": 2000,
+        "F": 500,
+        "w": 2.00001,
+        "x0": 0.1,
+        "v0": 0,
+        "T": 12,
+        "n": 128
+      },
+      "info": {
+        "amplitud_max_muestreada_m": 2.633801431717359,
+        "integral_m2_s": 15.33700760921286,
+        "control_referencia": 2.877698079828406e-13,
+        "amplitud_estacionaria_m": 249.9862510686566
+      },
+      "sensitivity": {
+        "input": "k +0,01% (ganancia estacionaria)",
+        "change": 0.003975721691120711,
+        "amplification": 39.7572169112071
+      },
+      "runs": [
+        {
+          "method": "RK2 (punto medio)",
+          "group": "EDO",
+          "value": -1.530988369550208,
+          "ref": -1.3357425145425879,
+          "abs": 0.19524585500762015,
+          "rel": 0.1461702782399497,
+          "pct": 14.617027823994972,
+          "residual": null,
+          "records": 129,
+          "converged": true,
+          "maxError": 0.19554980431492597
+        },
+        {
+          "method": "RK4",
+          "group": "EDO",
+          "value": -1.3354040025897231,
+          "ref": -1.3357425145425879,
+          "abs": 0.00033851195286471736,
+          "rel": 0.00025342605268548896,
+          "pct": 0.025342605268548896,
+          "residual": null,
+          "records": 129,
+          "converged": true,
+          "maxError": 0.00033851195286471736
+        },
+        {
+          "method": "Trapecio",
+          "group": "Integración",
+          "value": 15.337167241306352,
+          "ref": 15.33700760921286,
+          "abs": 0.00015963209349223462,
+          "rel": 0.000010408294600854502,
+          "pct": 0.0010408294600854503,
+          "residual": null,
+          "records": 4,
+          "converged": true
+        },
+        {
+          "method": "Simpson 1/3",
+          "group": "Integración",
+          "value": 15.337007588485866,
+          "ref": 15.33700760921286,
+          "abs": 2.0726993454900366e-8,
+          "rel": 1.351436602434087e-9,
+          "pct": 1.351436602434087e-7,
+          "residual": null,
+          "records": 4,
+          "converged": true
+        },
+        {
+          "method": "Romberg",
+          "group": "Integración",
+          "value": 15.339403162623997,
+          "ref": 15.33700760921286,
+          "abs": 0.0023955534111372856,
+          "rel": 0.0001561943158780393,
+          "pct": 0.015619431587803928,
+          "residual": null,
+          "records": 7,
+          "converged": true
+        }
+      ]
+    },
+    {
+      "name": "Reconstrucción de sensores",
+      "label": "NORMAL",
+      "params": {
+        "n": 8,
+        "noise": 0,
+        "cluster": 1
+      },
+      "info": {
+        "nodos": 8,
+        "ruido": 0,
+        "agrupamiento": 1
+      },
+      "sensitivity": {
+        "input": "perturbación alternada ±10⁻⁷",
+        "amplification": 6.244911139041687,
+        "byMethod": {
+          "Lagrange": 6.244911139041687,
+          "Newton (diferencias divididas)": 6.244911137376352,
+          "Spline cúbico natural": 1.0493399654754043
+        }
+      },
+      "runs": [
+        {
+          "method": "Lagrange",
+          "group": "Interpolación",
+          "value": 0.000009007644782746608,
+          "ref": 0,
+          "abs": 0.000009007644782746608,
+          "rel": null,
+          "pct": null,
+          "residual": null,
+          "records": 81,
+          "converged": true,
+          "maxError": 0.00002436913830497489
+        },
+        {
+          "method": "Newton (diferencias divididas)",
+          "group": "Interpolación",
+          "value": 0.000009007644782729023,
+          "ref": 0,
+          "abs": 0.000009007644782729023,
+          "rel": null,
+          "pct": null,
+          "residual": null,
+          "records": 81,
+          "converged": true,
+          "maxError": 0.000024369138304947136
+        },
+        {
+          "method": "Spline cúbico natural",
+          "group": "Interpolación",
+          "value": 0.00005056592616120134,
+          "ref": 0,
+          "abs": 0.00005056592616120134,
+          "rel": null,
+          "pct": null,
+          "residual": null,
+          "records": 81,
+          "converged": true,
+          "maxError": 0.00011106119570514217
+        }
+      ]
+    },
+    {
+      "name": "Reconstrucción de sensores",
+      "label": "ESTRÉS",
+      "params": {
+        "n": 10,
+        "noise": 0.02,
+        "cluster": 1
+      },
+      "info": {
+        "nodos": 10,
+        "ruido": 0.02,
+        "agrupamiento": 1
+      },
+      "sensitivity": {
+        "input": "perturbación alternada ±10⁻⁷",
+        "amplification": 16.816576014211382,
+        "byMethod": {
+          "Lagrange": 16.816575970080017,
+          "Newton (diferencias divididas)": 16.816576014211382,
+          "Spline cúbico natural": 1.0394577582006903
+        }
+      },
+      "runs": [
+        {
+          "method": "Lagrange",
+          "group": "Interpolación",
+          "value": 0.024566561118925297,
+          "ref": 0,
+          "abs": 0.024566561118925297,
+          "rel": null,
+          "pct": null,
+          "residual": null,
+          "records": 81,
+          "converged": true,
+          "maxError": 0.062374723462605086
+        },
+        {
+          "method": "Newton (diferencias divididas)",
+          "group": "Interpolación",
+          "value": 0.02456656111892553,
+          "ref": 0,
+          "abs": 0.02456656111892553,
+          "rel": null,
+          "pct": null,
+          "residual": null,
+          "records": 81,
+          "converged": true,
+          "maxError": 0.062374723462605475
+        },
+        {
+          "method": "Spline cúbico natural",
+          "group": "Interpolación",
+          "value": 0.01247783397321777,
+          "ref": 0,
+          "abs": 0.01247783397321777,
+          "rel": null,
+          "pct": null,
+          "residual": null,
+          "records": 81,
+          "converged": true,
+          "maxError": 0.01990442086247668
+        }
+      ]
+    },
+    {
+      "name": "Reconstrucción de sensores",
+      "label": "MAL_CONDICIONADO",
+      "params": {
+        "n": 8,
+        "noise": 0.00001,
+        "cluster": 5
+      },
+      "info": {
+        "nodos": 8,
+        "ruido": 0.00001,
+        "agrupamiento": 5
+      },
+      "sensitivity": {
+        "input": "perturbación alternada ±10⁻⁷",
+        "amplification": 4609789627.398131,
+        "byMethod": {
+          "Lagrange": 4609789627.398131,
+          "Newton (diferencias divididas)": 4609789627.396894,
+          "Spline cúbico natural": 58.84943315603852
+        }
+      },
+      "runs": [
+        {
+          "method": "Lagrange",
+          "group": "Interpolación",
+          "value": 14371.719489326148,
+          "ref": 0,
+          "abs": 14371.719489326148,
+          "rel": null,
+          "pct": null,
+          "residual": null,
+          "records": 81,
+          "converged": true,
+          "maxError": 33361.47061973449
+        },
+        {
+          "method": "Newton (diferencias divididas)",
+          "group": "Interpolación",
+          "value": 14371.719489326073,
+          "ref": 0,
+          "abs": 14371.719489326073,
+          "rel": null,
+          "pct": null,
+          "residual": null,
+          "records": 81,
+          "converged": true,
+          "maxError": 33361.47061973422
+        },
+        {
+          "method": "Spline cúbico natural",
+          "group": "Interpolación",
+          "value": 0.019161517676600695,
+          "ref": 0,
+          "abs": 0.019161517676600695,
+          "rel": null,
+          "pct": null,
+          "residual": null,
+          "records": 81,
+          "converged": true,
+          "maxError": 0.03793445337715906
+        }
+      ]
+    }
+  ],
+  "refinement": [
+    {
+      "n": 32,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.15625,
+      "error": 0,
+      "maxError": 0,
+      "value": 12.5,
+      "reference": 12.5,
+      "case": "Detención de emergencia",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 32,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.15625,
+      "error": 0,
+      "maxError": 0,
+      "value": 12.5,
+      "reference": 12.5,
+      "case": "Detención de emergencia",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 32,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 12.5,
+      "reference": 12.5,
+      "case": "Detención de emergencia",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 32,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 12.5,
+      "reference": 12.5,
+      "case": "Detención de emergencia",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 32,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 12.5,
+      "reference": 12.5,
+      "case": "Detención de emergencia",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 64,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.078125,
+      "error": 0,
+      "maxError": 0,
+      "value": 12.5,
+      "reference": 12.5,
+      "case": "Detención de emergencia",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 64,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.078125,
+      "error": 0,
+      "maxError": 0,
+      "value": 12.5,
+      "reference": 12.5,
+      "case": "Detención de emergencia",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 64,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 12.5,
+      "reference": 12.5,
+      "case": "Detención de emergencia",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 64,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 12.5,
+      "reference": 12.5,
+      "case": "Detención de emergencia",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 64,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 12.5,
+      "reference": 12.5,
+      "case": "Detención de emergencia",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 128,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.0390625,
+      "error": 0,
+      "maxError": 0,
+      "value": 12.5,
+      "reference": 12.5,
+      "case": "Detención de emergencia",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 128,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.0390625,
+      "error": 0,
+      "maxError": 0,
+      "value": 12.5,
+      "reference": 12.5,
+      "case": "Detención de emergencia",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 128,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 12.5,
+      "reference": 12.5,
+      "case": "Detención de emergencia",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 128,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 12.5,
+      "reference": 12.5,
+      "case": "Detención de emergencia",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 128,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 12.5,
+      "reference": 12.5,
+      "case": "Detención de emergencia",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 16,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.625,
+      "error": 0,
+      "maxError": 0,
+      "value": 35,
+      "reference": 35,
+      "case": "Detención de emergencia",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 16,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.625,
+      "error": 0,
+      "maxError": 0,
+      "value": 35,
+      "reference": 35,
+      "case": "Detención de emergencia",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 16,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 35,
+      "reference": 35,
+      "case": "Detención de emergencia",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 16,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 35,
+      "reference": 35,
+      "case": "Detención de emergencia",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 16,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 35,
+      "reference": 35,
+      "case": "Detención de emergencia",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 32,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.3125,
+      "error": 0,
+      "maxError": 0,
+      "value": 35,
+      "reference": 35,
+      "case": "Detención de emergencia",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 32,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.3125,
+      "error": 0,
+      "maxError": 0,
+      "value": 35,
+      "reference": 35,
+      "case": "Detención de emergencia",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 32,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 35,
+      "reference": 35,
+      "case": "Detención de emergencia",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 32,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 35,
+      "reference": 35,
+      "case": "Detención de emergencia",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 32,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 35,
+      "reference": 35,
+      "case": "Detención de emergencia",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 64,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.15625,
+      "error": 0,
+      "maxError": 0,
+      "value": 35,
+      "reference": 35,
+      "case": "Detención de emergencia",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 64,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.15625,
+      "error": 0,
+      "maxError": 0,
+      "value": 35,
+      "reference": 35,
+      "case": "Detención de emergencia",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 64,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 35,
+      "reference": 35,
+      "case": "Detención de emergencia",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 64,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 35,
+      "reference": 35,
+      "case": "Detención de emergencia",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 64,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 0,
+      "maxError": null,
+      "value": 35,
+      "reference": 35,
+      "case": "Detención de emergencia",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 64,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.31645847197032373,
+      "error": 0.00001949404524559384,
+      "maxError": 0.017302836894921292,
+      "value": 9.995929837513536,
+      "reference": 9.995949331558782,
+      "case": "Detención de emergencia",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 64,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.31645847197032373,
+      "error": 2.4147791322093326e-8,
+      "maxError": 0.00002190208939722993,
+      "value": 9.99594930741099,
+      "reference": 9.995949331558782,
+      "case": "Detención de emergencia",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 64,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 0.00032599385266784964,
+      "maxError": null,
+      "value": 9.99627532541145,
+      "reference": 9.995949331558782,
+      "case": "Detención de emergencia",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 64,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 8.501473303113016e-9,
+      "maxError": null,
+      "value": 9.995949340060255,
+      "reference": 9.995949331558782,
+      "case": "Detención de emergencia",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 64,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 4.990710067431792e-10,
+      "maxError": null,
+      "value": 9.995949332057853,
+      "reference": 9.995949331558782,
+      "case": "Detención de emergencia",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 128,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.15822923598516186,
+      "error": 0.000004509480941550237,
+      "maxError": 0.004073431366496294,
+      "value": 9.99594482207784,
+      "reference": 9.995949331558782,
+      "case": "Detención de emergencia",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 128,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.15822923598516186,
+      "error": 1.4126406711056916e-9,
+      "maxError": 0.0000012824931818755658,
+      "value": 9.995949330146141,
+      "reference": 9.995949331558782,
+      "case": "Detención de emergencia",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 128,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 0.00008149886167529985,
+      "maxError": null,
+      "value": 9.996030830420457,
+      "reference": 9.995949331558782,
+      "case": "Detención de emergencia",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 128,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 5.313403050877241e-10,
+      "maxError": null,
+      "value": 9.995949332090122,
+      "reference": 9.995949331558782,
+      "case": "Detención de emergencia",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 128,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 4.990710067431792e-10,
+      "maxError": null,
+      "value": 9.995949332057853,
+      "reference": 9.995949331558782,
+      "case": "Detención de emergencia",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 256,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.07911461799258093,
+      "error": 0.0000010897199000936553,
+      "maxError": 0.0009884417122298927,
+      "value": 9.995948241838882,
+      "reference": 9.995949331558782,
+      "case": "Detención de emergencia",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 256,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.07911461799258093,
+      "error": 8.543210583411565e-11,
+      "maxError": 7.757911291150776e-8,
+      "value": 9.99594933147335,
+      "reference": 9.995949331558782,
+      "case": "Detención de emergencia",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 256,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 0.000020374740342887776,
+      "maxError": null,
+      "value": 9.995969706299125,
+      "reference": 9.995949331558782,
+      "case": "Detención de emergencia",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 256,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 3.3239189178857487e-11,
+      "maxError": null,
+      "value": 9.995949331592021,
+      "reference": 9.995949331558782,
+      "case": "Detención de emergencia",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 256,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 4.990710067431792e-10,
+      "maxError": null,
+      "value": 9.995949332057853,
+      "reference": 9.995949331558782,
+      "case": "Detención de emergencia",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 128,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.09375,
+      "error": 0.00011288926928259687,
+      "maxError": 0.0011176779480490708,
+      "value": -0.00009345227576441827,
+      "reference": -0.00020634154504701514,
+      "case": "Oscilaciones por viento",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 128,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.09375,
+      "error": 1.761228846302123e-7,
+      "maxError": 0.0000019596776480584888,
+      "value": -0.00020651766793164535,
+      "reference": -0.00020634154504701514,
+      "case": "Oscilaciones por viento",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 128,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 6.2485216653640485e-12,
+      "maxError": null,
+      "value": 0.007249615712824986,
+      "reference": 0.007249615719073507,
+      "case": "Oscilaciones por viento",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 128,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 6.711140324022757e-12,
+      "maxError": null,
+      "value": 0.007249615712362367,
+      "reference": 0.007249615719073507,
+      "case": "Oscilaciones por viento",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 128,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 0.0000018429933500239276,
+      "maxError": null,
+      "value": 0.0072477727257234835,
+      "reference": 0.007249615719073507,
+      "case": "Oscilaciones por viento",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 256,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.046875,
+      "error": 0.0000283282426640509,
+      "maxError": 0.00027674475688752725,
+      "value": -0.00017801330238296424,
+      "reference": -0.00020634154504701514,
+      "case": "Oscilaciones por viento",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 256,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.046875,
+      "error": 1.0231895706245588e-8,
+      "maxError": 1.2042507861048657e-7,
+      "value": -0.00020635177694272138,
+      "reference": -0.00020634154504701514,
+      "case": "Oscilaciones por viento",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 256,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 1.8766377340995177e-12,
+      "maxError": null,
+      "value": 0.00724961571719687,
+      "reference": 0.007249615719073507,
+      "case": "Oscilaciones por viento",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 256,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 4.1935899197653725e-13,
+      "maxError": null,
+      "value": 0.007249615718654148,
+      "reference": 0.007249615719073507,
+      "case": "Oscilaciones por viento",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 256,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 0.0000018429933500239276,
+      "maxError": null,
+      "value": 0.0072477727257234835,
+      "reference": 0.007249615719073507,
+      "case": "Oscilaciones por viento",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 512,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.0234375,
+      "error": 0.000007027895788555799,
+      "maxError": 0.00006874318406678223,
+      "value": -0.00019931364925845934,
+      "reference": -0.00020634154504701514,
+      "case": "Oscilaciones por viento",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 512,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.0234375,
+      "error": 6.143549577213286e-10,
+      "maxError": 7.456204334510552e-9,
+      "value": -0.00020634215940197286,
+      "reference": -0.00020634154504701514,
+      "case": "Oscilaciones por viento",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 512,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 4.88936148512753e-13,
+      "maxError": null,
+      "value": 0.007249615718584571,
+      "reference": 0.007249615719073507,
+      "case": "Oscilaciones por viento",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 512,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 2.6338306535755862e-14,
+      "maxError": null,
+      "value": 0.007249615719047169,
+      "reference": 0.007249615719073507,
+      "case": "Oscilaciones por viento",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 512,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 0.0000018429933500239276,
+      "maxError": null,
+      "value": 0.0072477727257234835,
+      "reference": 0.007249615719073507,
+      "case": "Oscilaciones por viento",
+      "scenario": "NORMAL"
+    },
+    {
+      "n": 64,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.1875,
+      "error": 0.19479733851401426,
+      "maxError": 0.19719796304067613,
+      "value": -0.698450065908533,
+      "reference": -0.5036527273945187,
+      "case": "Oscilaciones por viento",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 64,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.1875,
+      "error": 0.001326011112217862,
+      "maxError": 0.0013820278487025328,
+      "value": -0.5023267162823009,
+      "reference": -0.5036527273945187,
+      "case": "Oscilaciones por viento",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 64,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 0.0000936228151342533,
+      "maxError": null,
+      "value": 3.899530871572155,
+      "reference": 3.8994372487570206,
+      "case": "Oscilaciones por viento",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 64,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 5.385526602452728e-8,
+      "maxError": null,
+      "value": 3.8994371949017546,
+      "reference": 3.8994372487570206,
+      "case": "Oscilaciones por viento",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 64,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 0.00013116795717316165,
+      "maxError": null,
+      "value": 3.8995684167141937,
+      "reference": 3.8994372487570206,
+      "case": "Oscilaciones por viento",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 128,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.09375,
+      "error": 0.04766390089065364,
+      "maxError": 0.049147573912493636,
+      "value": -0.5513166282851724,
+      "reference": -0.5036527273945187,
+      "case": "Oscilaciones por viento",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 128,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.09375,
+      "error": 0.00007685922504285791,
+      "maxError": 0.00008537239001679686,
+      "value": -0.5035758681694759,
+      "reference": -0.5036527273945187,
+      "case": "Oscilaciones por viento",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 128,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 0.000023403181317327437,
+      "maxError": null,
+      "value": 3.899460651938338,
+      "reference": 3.8994372487570206,
+      "case": "Oscilaciones por viento",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 128,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 3.3632909790526355e-9,
+      "maxError": null,
+      "value": 3.8994372453937296,
+      "reference": 3.8994372487570206,
+      "case": "Oscilaciones por viento",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 128,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 0.00013116795717316165,
+      "maxError": null,
+      "value": 3.8995684167141937,
+      "reference": 3.8994372487570206,
+      "case": "Oscilaciones por viento",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 256,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.046875,
+      "error": 0.011726568299933793,
+      "maxError": 0.01226740408365748,
+      "value": -0.5153792956944525,
+      "reference": -0.5036527273945187,
+      "case": "Oscilaciones por viento",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 256,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.046875,
+      "error": 0.000004572184672535506,
+      "maxError": 0.000005316151182363504,
+      "value": -0.5036481552098462,
+      "reference": -0.5036527273945187,
+      "case": "Oscilaciones por viento",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 256,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 0.0000058506377018652245,
+      "maxError": null,
+      "value": 3.8994430993947224,
+      "reference": 3.8994372487570206,
+      "case": "Oscilaciones por viento",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 256,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 2.1017054763206033e-10,
+      "maxError": null,
+      "value": 3.89943724854685,
+      "reference": 3.8994372487570206,
+      "case": "Oscilaciones por viento",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 256,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 0.00013116795717316165,
+      "maxError": null,
+      "value": 3.8995684167141937,
+      "reference": 3.8994372487570206,
+      "case": "Oscilaciones por viento",
+      "scenario": "ESTRÉS"
+    },
+    {
+      "n": 128,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.09375,
+      "error": 0.19524585500762015,
+      "maxError": 0.19554980431492597,
+      "value": -1.530988369550208,
+      "reference": -1.3357425145425879,
+      "case": "Oscilaciones por viento",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 128,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.09375,
+      "error": 0.00033851195286471736,
+      "maxError": 0.00033851195286471736,
+      "value": -1.3354040025897231,
+      "reference": -1.3357425145425879,
+      "case": "Oscilaciones por viento",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 128,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 0.00015963209349223462,
+      "maxError": null,
+      "value": 15.337167241306352,
+      "reference": 15.33700760921286,
+      "case": "Oscilaciones por viento",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 128,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 2.0726993454900366e-8,
+      "maxError": null,
+      "value": 15.337007588485866,
+      "reference": 15.33700760921286,
+      "case": "Oscilaciones por viento",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 128,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 0.0023955534111372856,
+      "maxError": null,
+      "value": 15.339403162623997,
+      "reference": 15.33700760921286,
+      "case": "Oscilaciones por viento",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 256,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.046875,
+      "error": 0.048146323289976145,
+      "maxError": 0.0485793384107176,
+      "value": -1.383888837832564,
+      "reference": -1.3357425145425879,
+      "case": "Oscilaciones por viento",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 256,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.046875,
+      "error": 0.00002088095230878828,
+      "maxError": 0.0000211202954734091,
+      "value": -1.335721633590279,
+      "reference": -1.3357425145425879,
+      "case": "Oscilaciones por viento",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 256,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 0.00003990705192258304,
+      "maxError": null,
+      "value": 15.337047516264782,
+      "reference": 15.33700760921286,
+      "case": "Oscilaciones por viento",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 256,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 1.2952661165854806e-9,
+      "maxError": null,
+      "value": 15.337007607917593,
+      "reference": 15.33700760921286,
+      "case": "Oscilaciones por viento",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 256,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 0.0023955534111372856,
+      "maxError": null,
+      "value": 15.339403162623997,
+      "reference": 15.33700760921286,
+      "case": "Oscilaciones por viento",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 512,
+      "method": "RK2 (punto medio)",
+      "group": "EDO",
+      "step": 0.0234375,
+      "error": 0.01195241285812898,
+      "maxError": 0.01212080493133083,
+      "value": -1.3476949274007168,
+      "reference": -1.3357425145425879,
+      "case": "Oscilaciones por viento",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 512,
+      "method": "RK4",
+      "group": "EDO",
+      "step": 0.0234375,
+      "error": 0.0000012932594206649384,
+      "maxError": 0.0000013181394509231836,
+      "value": -1.3357412212831672,
+      "reference": -1.3357425145425879,
+      "case": "Oscilaciones por viento",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 512,
+      "method": "Trapecio",
+      "group": "Integración",
+      "step": null,
+      "error": 0.000009976702296299322,
+      "maxError": null,
+      "value": 15.337017585915156,
+      "reference": 15.33700760921286,
+      "case": "Oscilaciones por viento",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 512,
+      "method": "Simpson 1/3",
+      "group": "Integración",
+      "step": null,
+      "error": 8.095568659882701e-11,
+      "maxError": null,
+      "value": 15.337007609131904,
+      "reference": 15.33700760921286,
+      "case": "Oscilaciones por viento",
+      "scenario": "MAL_CONDICIONADO"
+    },
+    {
+      "n": 512,
+      "method": "Romberg",
+      "group": "Integración",
+      "step": null,
+      "error": 0.0023955534111372856,
+      "maxError": null,
+      "value": 15.339403162623997,
+      "reference": 15.33700760921286,
+      "case": "Oscilaciones por viento",
+      "scenario": "MAL_CONDICIONADO"
+    }
+  ],
+  "matrix": {
+    "A": [
+      [
+        4,
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        4,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        4,
+        -1
+      ],
+      [
+        0,
+        0,
+        -1,
+        4
+      ]
+    ],
+    "b": [
+      2,
+      4,
+      6,
+      13
+    ],
+    "ref": [
+      1,
+      2,
+      3.0000000000000004,
+      4
+    ],
+    "cond": 2.7272727272727275,
+    "pert": [
+      1.0000036363636364,
+      2.000004545454545,
+      3.000004545454545,
+      4.000003636363636
+    ],
+    "change": 0.000008232168306733793,
+    "amplification": 1.1272360696943011,
+    "threshold": 1.4999999999999998e-9,
+    "runs": [
+      {
+        "method": "Jacobi",
+        "rows": [
+          {
+            "k": 0,
+            "x": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "error": 5.477225575051661,
+            "res": 14.999999999999998,
+            "rel": 1
+          },
+          {
+            "k": 1,
+            "x": [
+              0.5,
+              1,
+              1.5,
+              3.25
+            ],
+            "error": 2.0155644370746377,
+            "res": 5.031152949374526,
+            "rel": 0.36799003609699366
+          },
+          {
+            "k": 2,
+            "x": [
+              0.75,
+              1.5,
+              2.5625,
+              3.625
+            ],
+            "error": 0.8028270361665708,
+            "res": 1.966516590319034,
+            "rel": 0.1465754924944822
+          },
+          {
+            "k": 3,
+            "x": [
+              0.875,
+              1.828125,
+              2.78125,
+              3.890625
+            ],
+            "error": 0.32400689614574596,
+            "res": 0.7913410788812875,
+            "rel": 0.059155295268752905
+          },
+          {
+            "k": 4,
+            "x": [
+              0.95703125,
+              1.9140625,
+              2.9296875,
+              3.9453125
+            ],
+            "error": 0.13101960805662854,
+            "res": 0.319859626498973,
+            "rel": 0.02392079826936702
+          },
+          {
+            "k": 5,
+            "x": [
+              0.978515625,
+              1.9716796875,
+              2.96484375,
+              3.982421875
+            ],
+            "error": 0.05299595137193442,
+            "res": 0.1293714970653493,
+            "rel": 0.009675692674285112
+          },
+          {
+            "k": 6,
+            "x": [
+              0.992919921875,
+              1.98583984375,
+              2.988525390625,
+              3.9912109375
+            ],
+            "error": 0.02143715958839398,
+            "res": 0.05233101761102418,
+            "rel": 0.003913871958467182
+          },
+          {
+            "k": 7,
+            "x": [
+              0.9964599609375,
+              1.995361328125,
+              2.9942626953125,
+              3.99713134765625
+            ],
+            "error": 0.008671504176004232,
+            "res": 0.021168290992673245,
+            "rel": 0.0015831928148992553
+          },
+          {
+            "k": 8,
+            "x": [
+              0.99884033203125,
+              1.9976806640625,
+              2.9981231689453125,
+              3.998565673828125
+            ],
+            "error": 0.0035076965894858137,
+            "res": 0.008562750609064827,
+            "rel": 0.0006404148489817729
+          },
+          {
+            "k": 9,
+            "x": [
+              0.999420166015625,
+              1.9992408752441406,
+              2.9990615844726562,
+              3.999530792236328
+            ],
+            "error": 0.0014188930445404922,
+            "res": 0.0034637052054773527,
+            "rel": 0.00025905324239400334
+          },
+          {
+            "k": 10,
+            "x": [
+              0.9998102188110352,
+              1.9996204376220703,
+              2.999692916870117,
+              3.999765396118164
+            ],
+            "error": 0.0005739542912601458,
+            "res": 0.0014010981770290875,
+            "rel": 0.00010478923743335735
+          },
+          {
+            "k": 11,
+            "x": [
+              0.9999051094055176,
+              1.999875783920288,
+              2.9998464584350586,
+              3.9999232292175293
+            ],
+            "error": 0.00023216938770255754,
+            "res": 0.0005667561173919693,
+            "rel": 0.00004238813693561776
+          },
+          {
+            "k": 12,
+            "x": [
+              0.999968945980072,
+              1.999937891960144,
+              2.9999497532844543,
+              3.9999616146087646
+            ],
+            "error": 0.00009391449010614902,
+            "res": 0.00022925766528202223,
+            "rel": 0.00001714636156924452
+          },
+          {
+            "k": 13,
+            "x": [
+              0.999984472990036,
+              1.9999796748161316,
+              2.999974876642227,
+              3.9999874383211136
+            ],
+            "error": 0.000037989209256782114,
+            "res": 0.00009273667364981443,
+            "rel": 0.000006935848950574543
+          },
+          {
+            "k": 14,
+            "x": [
+              0.9999949187040329,
+              1.9999898374080658,
+              2.9999917782843113,
+              3.999993719160557
+            ],
+            "error": 0.00001536695794589767,
+            "res": 0.000037512772492126204,
+            "rel": 0.000002805609835733802
+          },
+          {
+            "k": 15,
+            "x": [
+              0.9999974593520164,
+              1.999996674247086,
+              2.9999958891421556,
+              3.999997944571078
+            ],
+            "error": 0.0000062160650652344234,
+            "res": 0.000015174235226118171,
+            "rel": 0.0000011348930183829053
+          },
+          {
+            "k": 16,
+            "x": [
+              0.9999991685617715,
+              1.999998337123543,
+              2.999998654704541,
+              3.999998972285539
+            ],
+            "error": 0.0000025144511380762535,
+            "res": 0.000006138107087285849,
+            "rel": 4.590738693563004e-7
+          },
+          {
+            "k": 17,
+            "x": [
+              0.9999995842808858,
+              1.9999994558165781,
+              2.9999993273522705,
+              3.9999996636761352
+            ],
+            "error": 0.0000010171168513121312,
+            "res": 0.0000024829164734537546,
+            "rel": 1.8569928102742742e-7
+          },
+          {
+            "k": 18,
+            "x": [
+              0.9999998639541445,
+              1.999999727908289,
+              2.9999997798731783,
+              3.9999998318380676
+            ],
+            "error": 4.114324091071246e-7,
+            "res": 0.0000010043608113187987,
+            "rel": 7.511693711888869e-8
+          },
+          {
+            "k": 19,
+            "x": [
+              0.9999999319770723,
+              1.9999999109568307,
+              2.999999889936589,
+              3.9999999449682946
+            ],
+            "error": 1.6642790569972257e-7,
+            "res": 4.0627248242055906e-7,
+            "rel": 3.038543938336022e-8
+          },
+          {
+            "k": 20,
+            "x": [
+              0.9999999777392077,
+              1.9999999554784154,
+              2.9999999639812813,
+              3.9999999724841473
+            ],
+            "error": 6.732150214345288e-8,
+            "res": 1.6434067131256466e-7,
+            "rel": 1.2291168443033844e-8
+          },
+          {
+            "k": 21,
+            "x": [
+              0.9999999888696038,
+              1.9999999854301223,
+              2.9999999819906407,
+              3.9999999909953203
+            ],
+            "error": 2.723211985802916e-8,
+            "res": 6.647719797942611e-8,
+            "rel": 4.9718821116423176e-9
+          },
+          {
+            "k": 22,
+            "x": [
+              0.9999999963575306,
+              1.9999999927150611,
+              2.9999999941063606,
+              3.99999999549766
+            ],
+            "error": 1.101562399780006e-8,
+            "res": 2.6890591451891817e-8,
+            "rel": 2.0111685828634438e-9
+          },
+          {
+            "k": 23,
+            "x": [
+              0.9999999981787653,
+              1.9999999976159728,
+              2.9999999970531803,
+              3.99999999852659
+            ],
+            "error": 4.455913706510119e-9,
+            "res": 1.0877472736687085e-8,
+            "rel": 8.135348171173488e-10
+          },
+          {
+            "k": 24,
+            "x": [
+              0.9999999994039932,
+              1.9999999988079864,
+              2.9999999990356407,
+              3.999999999263295
+            ],
+            "error": 1.8024550758170285e-9,
+            "res": 4.40003014991501e-9,
+            "rel": 3.29081767971557e-10
+          },
+          {
+            "k": 25,
+            "x": [
+              0.9999999997019966,
+              1.9999999996099085,
+              2.9999999995178204,
+              3.99999999975891
+            ],
+            "error": 7.291085915444758e-10,
+            "res": 1.7798495835216954e-9,
+            "rel": 1.331164074865766e-10
+          },
+          {
+            "k": 26,
+            "x": [
+              0.9999999999024771,
+              1.9999999998049542,
+              2.9999999998422044,
+              3.999999999879455
+            ],
+            "error": 2.9493085825167885e-10,
+            "res": 7.199642129959008e-10,
+            "rel": 5.3846761322934385e-11
+          }
+        ],
+        "ok": true
+      },
+      {
+        "method": "Gauss-Seidel",
+        "rows": [
+          {
+            "k": 0,
+            "x": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "error": 5.477225575051661,
+            "res": 14.999999999999998,
+            "rel": 1
+          },
+          {
+            "k": 1,
+            "x": [
+              0.5,
+              1.125,
+              1.78125,
+              3.6953125
+            ],
+            "error": 1.6105312897166113,
+            "res": 4.253682056190407,
+            "rel": 0.294041438981892
+          },
+          {
+            "k": 2,
+            "x": [
+              0.78125,
+              1.640625,
+              2.833984375,
+              3.95849609375
+            ],
+            "error": 0.4541868724469583,
+            "res": 1.201409342793207,
+            "rel": 0.08292279845397356
+          },
+          {
+            "k": 3,
+            "x": [
+              0.91015625,
+              1.93603515625,
+              2.9736328125,
+              3.993408203125
+            ],
+            "error": 0.11358732769427166,
+            "res": 0.328614822996244,
+            "rel": 0.020738113874961283
+          },
+          {
+            "k": 4,
+            "x": [
+              0.9840087890625,
+              1.989410400390625,
+              2.9957046508789062,
+              3.9989261627197266
+            ],
+            "error": 0.019684044241747793,
+            "res": 0.05802181154173762,
+            "rel": 0.003593798351378313
+          },
+          {
+            "k": 5,
+            "x": [
+              0.9973526000976562,
+              1.9982643127441406,
+              2.999297618865967,
+              3.9998244047164917
+            ],
+            "error": 0.003247385017844219,
+            "res": 0.009597292410077498,
+            "rel": 0.000592888675725865
+          },
+          {
+            "k": 6,
+            "x": [
+              0.9995660781860352,
+              1.9997159242630005,
+              2.999885082244873,
+              3.9999712705612183
+            ],
+            "error": 0.000531994958700353,
+            "res": 0.0015728505331371555,
+            "rel": 0.00009712854645307085
+          },
+          {
+            "k": 7,
+            "x": [
+              0.9999289810657501,
+              1.9999535158276558,
+              2.9999811965972185,
+              3.9999952991493046
+            ],
+            "error": 0.0000870639607067941,
+            "res": 0.00025742007180398394,
+            "rel": 0.000015895631741618185
+          },
+          {
+            "k": 8,
+            "x": [
+              0.999988378956914,
+              1.9999923938885331,
+              2.9999969232594594,
+              3.999999230814865
+            ],
+            "error": 0.000014246387337965869,
+            "res": 0.00004212231613881654,
+            "rel": 0.00000260102256931996
+          },
+          {
+            "k": 9,
+            "x": [
+              0.9999980984721333,
+              1.9999987554328982,
+              2.9999994965619408,
+              3.999999874140485
+            ],
+            "error": 0.0000023311040294805134,
+            "res": 0.00000689238712078975,
+            "rel": 4.2559942027922167e-7
+          },
+          {
+            "k": 10,
+            "x": [
+              0.9999996888582245,
+              1.9999997963550413,
+              2.9999999176238816,
+              3.9999999794059704
+            ],
+            "error": 3.8143205506712205e-7,
+            "res": 0.0000011277822877316828,
+            "rel": 6.963964690527182e-8
+          },
+          {
+            "k": 11,
+            "x": [
+              0.9999999490887603,
+              1.9999999666781605,
+              2.9999999865210327,
+              3.999999996630258
+            ],
+            "error": 6.241263528822746e-8,
+            "res": 1.8453579175910853e-7,
+            "rel": 1.1394936073568375e-8
+          },
+          {
+            "k": 12,
+            "x": [
+              0.9999999916695401,
+              1.9999999945476432,
+              2.9999999977944753,
+              3.999999999448619
+            ],
+            "error": 1.021240022973651e-8,
+            "res": 3.0195061393380977e-8,
+            "rel": 1.8645206573658757e-9
+          },
+          {
+            "k": 13,
+            "x": [
+              0.9999999986369108,
+              1.9999999991078465,
+              2.9999999996391162,
+              3.999999999909779
+            ],
+            "error": 1.6710258022448754e-9,
+            "res": 4.940731009933353e-9,
+            "rel": 3.0508617535422836e-10
+          },
+          {
+            "k": 14,
+            "x": [
+              0.9999999997769616,
+              1.9999999998540194,
+              2.9999999999409495,
+              3.9999999999852376
+            ],
+            "error": 2.734252814381666e-10,
+            "res": 8.084375778749242e-10,
+            "rel": 4.992039814529414e-11
+          }
+        ],
+        "ok": true
+      },
+      {
+        "method": "LU",
+        "rows": [
+          {
+            "k": 0,
+            "x": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "error": 5.477225575051661,
+            "res": 14.999999999999998,
+            "rel": 1
+          },
+          {
+            "k": 1,
+            "x": [
+              1,
+              2,
+              2.9999999999999996,
+              4
+            ],
+            "error": 8.881784197001252e-16,
+            "res": 1.7763568394002505e-15,
+            "rel": 1.6215845185301646e-16
+          }
+        ],
+        "ok": true,
+        "L": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            -0.25,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -0.26666666666666666,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            -0.26785714285714285,
+            1
+          ]
+        ],
+        "U": [
+          [
+            4,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            3.75,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            3.7333333333333334,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            3.732142857142857
+          ]
+        ],
+        "P": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "method": "Gradiente conjugado",
+        "rows": [
+          {
+            "k": 0,
+            "x": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "error": 5.477225575051661,
+            "res": 14.999999999999998,
+            "rel": 1
+          },
+          {
+            "k": 1,
+            "x": [
+              0.6617647058823529,
+              1.3235294117647058,
+              1.9852941176470589,
+              4.301470588235294
+            ],
+            "error": 1.3009719882406585,
+            "res": 4.559564693072292,
+            "rel": 0.23752390154725145
+          },
+          {
+            "k": 2,
+            "x": [
+              0.8803498599577416,
+              1.7606997199154832,
+              3.0609306667977005,
+              4.042749742027419
+            ],
+            "error": 0.27770643971734504,
+            "res": 1.0346445865249365,
+            "rel": 0.05070202713254616
+          },
+          {
+            "k": 3,
+            "x": [
+              0.9504914830942622,
+              2.0048127721567623,
+              3.0060234695184427,
+              4.002551469646517
+            ],
+            "error": 0.05017019238985762,
+            "res": 0.21302590557483606,
+            "rel": 0.009159782028766345
+          },
+          {
+            "k": 4,
+            "x": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "error": 4.440892098500626e-16,
+            "res": 0,
+            "rel": 8.107922592650823e-17
+          }
+        ],
+        "ok": true
+      },
+      {
+        "method": "Referencia Cholesky",
+        "rows": [
+          {
+            "k": 0,
+            "x": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "error": 5.477225575051661,
+            "res": 14.999999999999998,
+            "rel": 1
+          },
+          {
+            "k": 1,
+            "x": [
+              1,
+              2,
+              3.0000000000000004,
+              4
+            ],
+            "error": 0,
+            "res": 1.831026719408895e-15,
+            "rel": 0
+          }
+        ],
+        "ok": true
+      }
+    ]
+  },
+  "sensor": {
+    "all": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        10
+      ]
+    ],
+    "train": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        10
+      ]
+    ],
+    "test": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "runs": [
+      {
+        "method": "Lagrange",
+        "rows": [
+          {
+            "t": 1,
+            "y": 2,
+            "v": 2,
+            "error": 0
+          },
+          {
+            "t": 3,
+            "y": 6,
+            "v": 6,
+            "error": 0
+          }
+        ],
+        "rmse": 0,
+        "max": 0,
+        "curve": [
+          [
+            0,
+            0
+          ],
+          [
+            0.041666666666666664,
+            0.0833333333333334
+          ],
+          [
+            0.08333333333333333,
+            0.16666666666666657
+          ],
+          [
+            0.125,
+            0.25
+          ],
+          [
+            0.16666666666666666,
+            0.33333333333333326
+          ],
+          [
+            0.20833333333333334,
+            0.41666666666666674
+          ],
+          [
+            0.25,
+            0.5000000000000002
+          ],
+          [
+            0.2916666666666667,
+            0.5833333333333335
+          ],
+          [
+            0.3333333333333333,
+            0.6666666666666663
+          ],
+          [
+            0.375,
+            0.75
+          ],
+          [
+            0.4166666666666667,
+            0.8333333333333335
+          ],
+          [
+            0.4583333333333333,
+            0.9166666666666665
+          ],
+          [
+            0.5,
+            1.0000000000000004
+          ],
+          [
+            0.5416666666666666,
+            1.083333333333333
+          ],
+          [
+            0.5833333333333334,
+            1.166666666666667
+          ],
+          [
+            0.625,
+            1.25
+          ],
+          [
+            0.6666666666666666,
+            1.3333333333333337
+          ],
+          [
+            0.7083333333333334,
+            1.4166666666666665
+          ],
+          [
+            0.75,
+            1.5
+          ],
+          [
+            0.7916666666666666,
+            1.5833333333333326
+          ],
+          [
+            0.8333333333333334,
+            1.6666666666666665
+          ],
+          [
+            0.875,
+            1.75
+          ],
+          [
+            0.9166666666666666,
+            1.8333333333333326
+          ],
+          [
+            0.9583333333333334,
+            1.916666666666666
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1.0416666666666667,
+            2.083333333333334
+          ],
+          [
+            1.0833333333333333,
+            2.166666666666666
+          ],
+          [
+            1.125,
+            2.25
+          ],
+          [
+            1.1666666666666667,
+            2.333333333333333
+          ],
+          [
+            1.2083333333333333,
+            2.416666666666667
+          ],
+          [
+            1.25,
+            2.5
+          ],
+          [
+            1.2916666666666667,
+            2.583333333333333
+          ],
+          [
+            1.3333333333333333,
+            2.666666666666667
+          ],
+          [
+            1.375,
+            2.75
+          ],
+          [
+            1.4166666666666667,
+            2.833333333333333
+          ],
+          [
+            1.4583333333333333,
+            2.916666666666667
+          ],
+          [
+            1.5,
+            3
+          ],
+          [
+            1.5416666666666667,
+            3.083333333333333
+          ],
+          [
+            1.5833333333333333,
+            3.166666666666667
+          ],
+          [
+            1.625,
+            3.25
+          ],
+          [
+            1.6666666666666667,
+            3.3333333333333326
+          ],
+          [
+            1.7083333333333333,
+            3.4166666666666674
+          ],
+          [
+            1.75,
+            3.5
+          ],
+          [
+            1.7916666666666667,
+            3.583333333333333
+          ],
+          [
+            1.8333333333333333,
+            3.6666666666666674
+          ],
+          [
+            1.875,
+            3.75
+          ],
+          [
+            1.9166666666666667,
+            3.833333333333333
+          ],
+          [
+            1.9583333333333333,
+            3.916666666666667
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2.0416666666666665,
+            4.083333333333333
+          ],
+          [
+            2.0833333333333335,
+            4.166666666666667
+          ],
+          [
+            2.125,
+            4.25
+          ],
+          [
+            2.1666666666666665,
+            4.333333333333333
+          ],
+          [
+            2.2083333333333335,
+            4.416666666666668
+          ],
+          [
+            2.25,
+            4.5
+          ],
+          [
+            2.2916666666666665,
+            4.583333333333333
+          ],
+          [
+            2.3333333333333335,
+            4.666666666666667
+          ],
+          [
+            2.375,
+            4.75
+          ],
+          [
+            2.4166666666666665,
+            4.833333333333333
+          ],
+          [
+            2.4583333333333335,
+            4.916666666666668
+          ],
+          [
+            2.5,
+            5
+          ],
+          [
+            2.5416666666666665,
+            5.083333333333333
+          ],
+          [
+            2.5833333333333335,
+            5.166666666666667
+          ],
+          [
+            2.625,
+            5.25
+          ],
+          [
+            2.6666666666666665,
+            5.333333333333332
+          ],
+          [
+            2.7083333333333335,
+            5.416666666666667
+          ],
+          [
+            2.75,
+            5.5
+          ],
+          [
+            2.7916666666666665,
+            5.583333333333332
+          ],
+          [
+            2.8333333333333335,
+            5.666666666666667
+          ],
+          [
+            2.875,
+            5.75
+          ],
+          [
+            2.9166666666666665,
+            5.833333333333334
+          ],
+          [
+            2.9583333333333335,
+            5.916666666666667
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3.0416666666666665,
+            6.083333333333334
+          ],
+          [
+            3.0833333333333335,
+            6.166666666666667
+          ],
+          [
+            3.125,
+            6.25
+          ],
+          [
+            3.1666666666666665,
+            6.333333333333333
+          ],
+          [
+            3.2083333333333335,
+            6.416666666666666
+          ],
+          [
+            3.25,
+            6.5
+          ],
+          [
+            3.2916666666666665,
+            6.583333333333333
+          ],
+          [
+            3.3333333333333335,
+            6.666666666666668
+          ],
+          [
+            3.375,
+            6.75
+          ],
+          [
+            3.4166666666666665,
+            6.833333333333332
+          ],
+          [
+            3.4583333333333335,
+            6.916666666666667
+          ],
+          [
+            3.5,
+            7
+          ],
+          [
+            3.5416666666666665,
+            7.083333333333332
+          ],
+          [
+            3.5833333333333335,
+            7.166666666666666
+          ],
+          [
+            3.625,
+            7.25
+          ],
+          [
+            3.6666666666666665,
+            7.333333333333334
+          ],
+          [
+            3.7083333333333335,
+            7.416666666666668
+          ],
+          [
+            3.75,
+            7.5
+          ],
+          [
+            3.7916666666666665,
+            7.583333333333333
+          ],
+          [
+            3.8333333333333335,
+            7.666666666666668
+          ],
+          [
+            3.875,
+            7.75
+          ],
+          [
+            3.9166666666666665,
+            7.833333333333333
+          ],
+          [
+            3.9583333333333335,
+            7.916666666666666
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4.041666666666667,
+            8.083333333333334
+          ],
+          [
+            4.083333333333333,
+            8.166666666666666
+          ],
+          [
+            4.125,
+            8.25
+          ],
+          [
+            4.166666666666667,
+            8.333333333333336
+          ],
+          [
+            4.208333333333333,
+            8.416666666666664
+          ],
+          [
+            4.25,
+            8.5
+          ],
+          [
+            4.291666666666667,
+            8.583333333333334
+          ],
+          [
+            4.333333333333333,
+            8.666666666666666
+          ],
+          [
+            4.375,
+            8.75
+          ],
+          [
+            4.416666666666667,
+            8.833333333333336
+          ],
+          [
+            4.458333333333333,
+            8.916666666666668
+          ],
+          [
+            4.5,
+            9
+          ],
+          [
+            4.541666666666667,
+            9.083333333333334
+          ],
+          [
+            4.583333333333333,
+            9.166666666666666
+          ],
+          [
+            4.625,
+            9.25
+          ],
+          [
+            4.666666666666667,
+            9.333333333333336
+          ],
+          [
+            4.708333333333333,
+            9.416666666666666
+          ],
+          [
+            4.75,
+            9.5
+          ],
+          [
+            4.791666666666667,
+            9.583333333333334
+          ],
+          [
+            4.833333333333333,
+            9.666666666666666
+          ],
+          [
+            4.875,
+            9.75
+          ],
+          [
+            4.916666666666667,
+            9.833333333333334
+          ],
+          [
+            4.958333333333333,
+            9.916666666666668
+          ],
+          [
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "method": "Newton (diferencias divididas)",
+        "rows": [
+          {
+            "t": 1,
+            "y": 2,
+            "v": 2,
+            "error": 0
+          },
+          {
+            "t": 3,
+            "y": 6,
+            "v": 6,
+            "error": 0
+          }
+        ],
+        "rmse": 0,
+        "max": 0,
+        "curve": [
+          [
+            0,
+            0
+          ],
+          [
+            0.041666666666666664,
+            0.08333333333333333
+          ],
+          [
+            0.08333333333333333,
+            0.16666666666666666
+          ],
+          [
+            0.125,
+            0.25
+          ],
+          [
+            0.16666666666666666,
+            0.3333333333333333
+          ],
+          [
+            0.20833333333333334,
+            0.4166666666666667
+          ],
+          [
+            0.25,
+            0.5
+          ],
+          [
+            0.2916666666666667,
+            0.5833333333333334
+          ],
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ],
+          [
+            0.375,
+            0.75
+          ],
+          [
+            0.4166666666666667,
+            0.8333333333333334
+          ],
+          [
+            0.4583333333333333,
+            0.9166666666666666
+          ],
+          [
+            0.5,
+            1
+          ],
+          [
+            0.5416666666666666,
+            1.0833333333333333
+          ],
+          [
+            0.5833333333333334,
+            1.1666666666666667
+          ],
+          [
+            0.625,
+            1.25
+          ],
+          [
+            0.6666666666666666,
+            1.3333333333333333
+          ],
+          [
+            0.7083333333333334,
+            1.4166666666666667
+          ],
+          [
+            0.75,
+            1.5
+          ],
+          [
+            0.7916666666666666,
+            1.5833333333333333
+          ],
+          [
+            0.8333333333333334,
+            1.6666666666666667
+          ],
+          [
+            0.875,
+            1.75
+          ],
+          [
+            0.9166666666666666,
+            1.8333333333333333
+          ],
+          [
+            0.9583333333333334,
+            1.9166666666666667
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1.0416666666666667,
+            2.0833333333333335
+          ],
+          [
+            1.0833333333333333,
+            2.1666666666666665
+          ],
+          [
+            1.125,
+            2.25
+          ],
+          [
+            1.1666666666666667,
+            2.3333333333333335
+          ],
+          [
+            1.2083333333333333,
+            2.4166666666666665
+          ],
+          [
+            1.25,
+            2.5
+          ],
+          [
+            1.2916666666666667,
+            2.5833333333333335
+          ],
+          [
+            1.3333333333333333,
+            2.6666666666666665
+          ],
+          [
+            1.375,
+            2.75
+          ],
+          [
+            1.4166666666666667,
+            2.8333333333333335
+          ],
+          [
+            1.4583333333333333,
+            2.9166666666666665
+          ],
+          [
+            1.5,
+            3
+          ],
+          [
+            1.5416666666666667,
+            3.0833333333333335
+          ],
+          [
+            1.5833333333333333,
+            3.1666666666666665
+          ],
+          [
+            1.625,
+            3.25
+          ],
+          [
+            1.6666666666666667,
+            3.3333333333333335
+          ],
+          [
+            1.7083333333333333,
+            3.4166666666666665
+          ],
+          [
+            1.75,
+            3.5
+          ],
+          [
+            1.7916666666666667,
+            3.5833333333333335
+          ],
+          [
+            1.8333333333333333,
+            3.6666666666666665
+          ],
+          [
+            1.875,
+            3.75
+          ],
+          [
+            1.9166666666666667,
+            3.8333333333333335
+          ],
+          [
+            1.9583333333333333,
+            3.9166666666666665
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2.0416666666666665,
+            4.083333333333333
+          ],
+          [
+            2.0833333333333335,
+            4.166666666666667
+          ],
+          [
+            2.125,
+            4.25
+          ],
+          [
+            2.1666666666666665,
+            4.333333333333333
+          ],
+          [
+            2.2083333333333335,
+            4.416666666666667
+          ],
+          [
+            2.25,
+            4.5
+          ],
+          [
+            2.2916666666666665,
+            4.583333333333333
+          ],
+          [
+            2.3333333333333335,
+            4.666666666666667
+          ],
+          [
+            2.375,
+            4.75
+          ],
+          [
+            2.4166666666666665,
+            4.833333333333333
+          ],
+          [
+            2.4583333333333335,
+            4.916666666666667
+          ],
+          [
+            2.5,
+            5
+          ],
+          [
+            2.5416666666666665,
+            5.083333333333333
+          ],
+          [
+            2.5833333333333335,
+            5.166666666666667
+          ],
+          [
+            2.625,
+            5.25
+          ],
+          [
+            2.6666666666666665,
+            5.333333333333333
+          ],
+          [
+            2.7083333333333335,
+            5.416666666666667
+          ],
+          [
+            2.75,
+            5.5
+          ],
+          [
+            2.7916666666666665,
+            5.583333333333333
+          ],
+          [
+            2.8333333333333335,
+            5.666666666666667
+          ],
+          [
+            2.875,
+            5.75
+          ],
+          [
+            2.9166666666666665,
+            5.833333333333333
+          ],
+          [
+            2.9583333333333335,
+            5.916666666666667
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3.0416666666666665,
+            6.083333333333333
+          ],
+          [
+            3.0833333333333335,
+            6.166666666666667
+          ],
+          [
+            3.125,
+            6.25
+          ],
+          [
+            3.1666666666666665,
+            6.333333333333333
+          ],
+          [
+            3.2083333333333335,
+            6.416666666666667
+          ],
+          [
+            3.25,
+            6.5
+          ],
+          [
+            3.2916666666666665,
+            6.583333333333333
+          ],
+          [
+            3.3333333333333335,
+            6.666666666666667
+          ],
+          [
+            3.375,
+            6.75
+          ],
+          [
+            3.4166666666666665,
+            6.833333333333333
+          ],
+          [
+            3.4583333333333335,
+            6.916666666666667
+          ],
+          [
+            3.5,
+            7
+          ],
+          [
+            3.5416666666666665,
+            7.083333333333333
+          ],
+          [
+            3.5833333333333335,
+            7.166666666666667
+          ],
+          [
+            3.625,
+            7.25
+          ],
+          [
+            3.6666666666666665,
+            7.333333333333333
+          ],
+          [
+            3.7083333333333335,
+            7.416666666666667
+          ],
+          [
+            3.75,
+            7.5
+          ],
+          [
+            3.7916666666666665,
+            7.583333333333333
+          ],
+          [
+            3.8333333333333335,
+            7.666666666666667
+          ],
+          [
+            3.875,
+            7.75
+          ],
+          [
+            3.9166666666666665,
+            7.833333333333333
+          ],
+          [
+            3.9583333333333335,
+            7.916666666666667
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4.041666666666667,
+            8.083333333333334
+          ],
+          [
+            4.083333333333333,
+            8.166666666666666
+          ],
+          [
+            4.125,
+            8.25
+          ],
+          [
+            4.166666666666667,
+            8.333333333333334
+          ],
+          [
+            4.208333333333333,
+            8.416666666666666
+          ],
+          [
+            4.25,
+            8.5
+          ],
+          [
+            4.291666666666667,
+            8.583333333333334
+          ],
+          [
+            4.333333333333333,
+            8.666666666666666
+          ],
+          [
+            4.375,
+            8.75
+          ],
+          [
+            4.416666666666667,
+            8.833333333333334
+          ],
+          [
+            4.458333333333333,
+            8.916666666666666
+          ],
+          [
+            4.5,
+            9
+          ],
+          [
+            4.541666666666667,
+            9.083333333333334
+          ],
+          [
+            4.583333333333333,
+            9.166666666666666
+          ],
+          [
+            4.625,
+            9.25
+          ],
+          [
+            4.666666666666667,
+            9.333333333333334
+          ],
+          [
+            4.708333333333333,
+            9.416666666666666
+          ],
+          [
+            4.75,
+            9.5
+          ],
+          [
+            4.791666666666667,
+            9.583333333333334
+          ],
+          [
+            4.833333333333333,
+            9.666666666666666
+          ],
+          [
+            4.875,
+            9.75
+          ],
+          [
+            4.916666666666667,
+            9.833333333333334
+          ],
+          [
+            4.958333333333333,
+            9.916666666666666
+          ],
+          [
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "method": "Spline cúbico natural",
+        "rows": [
+          {
+            "t": 1,
+            "y": 2,
+            "v": 2,
+            "error": 0
+          },
+          {
+            "t": 3,
+            "y": 6,
+            "v": 6,
+            "error": 0
+          }
+        ],
+        "rmse": 0,
+        "max": 0,
+        "curve": [
+          [
+            0,
+            0
+          ],
+          [
+            0.041666666666666664,
+            0.08333333333333333
+          ],
+          [
+            0.08333333333333333,
+            0.16666666666666666
+          ],
+          [
+            0.125,
+            0.25
+          ],
+          [
+            0.16666666666666666,
+            0.3333333333333333
+          ],
+          [
+            0.20833333333333334,
+            0.4166666666666667
+          ],
+          [
+            0.25,
+            0.5
+          ],
+          [
+            0.2916666666666667,
+            0.5833333333333334
+          ],
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ],
+          [
+            0.375,
+            0.75
+          ],
+          [
+            0.4166666666666667,
+            0.8333333333333334
+          ],
+          [
+            0.4583333333333333,
+            0.9166666666666666
+          ],
+          [
+            0.5,
+            1
+          ],
+          [
+            0.5416666666666666,
+            1.0833333333333333
+          ],
+          [
+            0.5833333333333334,
+            1.1666666666666667
+          ],
+          [
+            0.625,
+            1.25
+          ],
+          [
+            0.6666666666666666,
+            1.3333333333333333
+          ],
+          [
+            0.7083333333333334,
+            1.4166666666666667
+          ],
+          [
+            0.75,
+            1.5
+          ],
+          [
+            0.7916666666666666,
+            1.5833333333333333
+          ],
+          [
+            0.8333333333333334,
+            1.6666666666666667
+          ],
+          [
+            0.875,
+            1.75
+          ],
+          [
+            0.9166666666666666,
+            1.8333333333333333
+          ],
+          [
+            0.9583333333333334,
+            1.9166666666666667
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1.0416666666666667,
+            2.0833333333333335
+          ],
+          [
+            1.0833333333333333,
+            2.1666666666666665
+          ],
+          [
+            1.125,
+            2.25
+          ],
+          [
+            1.1666666666666667,
+            2.3333333333333335
+          ],
+          [
+            1.2083333333333333,
+            2.4166666666666665
+          ],
+          [
+            1.25,
+            2.5
+          ],
+          [
+            1.2916666666666667,
+            2.5833333333333335
+          ],
+          [
+            1.3333333333333333,
+            2.6666666666666665
+          ],
+          [
+            1.375,
+            2.75
+          ],
+          [
+            1.4166666666666667,
+            2.8333333333333335
+          ],
+          [
+            1.4583333333333333,
+            2.9166666666666665
+          ],
+          [
+            1.5,
+            3
+          ],
+          [
+            1.5416666666666667,
+            3.0833333333333335
+          ],
+          [
+            1.5833333333333333,
+            3.1666666666666665
+          ],
+          [
+            1.625,
+            3.25
+          ],
+          [
+            1.6666666666666667,
+            3.3333333333333335
+          ],
+          [
+            1.7083333333333333,
+            3.4166666666666665
+          ],
+          [
+            1.75,
+            3.5
+          ],
+          [
+            1.7916666666666667,
+            3.5833333333333335
+          ],
+          [
+            1.8333333333333333,
+            3.6666666666666665
+          ],
+          [
+            1.875,
+            3.75
+          ],
+          [
+            1.9166666666666667,
+            3.8333333333333335
+          ],
+          [
+            1.9583333333333333,
+            3.9166666666666665
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2.0416666666666665,
+            4.083333333333333
+          ],
+          [
+            2.0833333333333335,
+            4.166666666666667
+          ],
+          [
+            2.125,
+            4.25
+          ],
+          [
+            2.1666666666666665,
+            4.333333333333333
+          ],
+          [
+            2.2083333333333335,
+            4.416666666666667
+          ],
+          [
+            2.25,
+            4.5
+          ],
+          [
+            2.2916666666666665,
+            4.583333333333333
+          ],
+          [
+            2.3333333333333335,
+            4.666666666666667
+          ],
+          [
+            2.375,
+            4.75
+          ],
+          [
+            2.4166666666666665,
+            4.833333333333333
+          ],
+          [
+            2.4583333333333335,
+            4.916666666666667
+          ],
+          [
+            2.5,
+            5
+          ],
+          [
+            2.5416666666666665,
+            5.083333333333333
+          ],
+          [
+            2.5833333333333335,
+            5.166666666666667
+          ],
+          [
+            2.625,
+            5.25
+          ],
+          [
+            2.6666666666666665,
+            5.333333333333333
+          ],
+          [
+            2.7083333333333335,
+            5.416666666666667
+          ],
+          [
+            2.75,
+            5.5
+          ],
+          [
+            2.7916666666666665,
+            5.583333333333333
+          ],
+          [
+            2.8333333333333335,
+            5.666666666666667
+          ],
+          [
+            2.875,
+            5.75
+          ],
+          [
+            2.9166666666666665,
+            5.833333333333333
+          ],
+          [
+            2.9583333333333335,
+            5.916666666666667
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3.0416666666666665,
+            6.083333333333333
+          ],
+          [
+            3.0833333333333335,
+            6.166666666666667
+          ],
+          [
+            3.125,
+            6.25
+          ],
+          [
+            3.1666666666666665,
+            6.333333333333333
+          ],
+          [
+            3.2083333333333335,
+            6.416666666666667
+          ],
+          [
+            3.25,
+            6.5
+          ],
+          [
+            3.2916666666666665,
+            6.583333333333333
+          ],
+          [
+            3.3333333333333335,
+            6.666666666666667
+          ],
+          [
+            3.375,
+            6.75
+          ],
+          [
+            3.4166666666666665,
+            6.833333333333333
+          ],
+          [
+            3.4583333333333335,
+            6.916666666666667
+          ],
+          [
+            3.5,
+            7
+          ],
+          [
+            3.5416666666666665,
+            7.083333333333333
+          ],
+          [
+            3.5833333333333335,
+            7.166666666666667
+          ],
+          [
+            3.625,
+            7.25
+          ],
+          [
+            3.6666666666666665,
+            7.333333333333333
+          ],
+          [
+            3.7083333333333335,
+            7.416666666666667
+          ],
+          [
+            3.75,
+            7.5
+          ],
+          [
+            3.7916666666666665,
+            7.583333333333333
+          ],
+          [
+            3.8333333333333335,
+            7.666666666666667
+          ],
+          [
+            3.875,
+            7.75
+          ],
+          [
+            3.9166666666666665,
+            7.833333333333333
+          ],
+          [
+            3.9583333333333335,
+            7.916666666666667
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4.041666666666667,
+            8.083333333333334
+          ],
+          [
+            4.083333333333333,
+            8.166666666666666
+          ],
+          [
+            4.125,
+            8.25
+          ],
+          [
+            4.166666666666667,
+            8.333333333333334
+          ],
+          [
+            4.208333333333333,
+            8.416666666666666
+          ],
+          [
+            4.25,
+            8.5
+          ],
+          [
+            4.291666666666667,
+            8.583333333333334
+          ],
+          [
+            4.333333333333333,
+            8.666666666666666
+          ],
+          [
+            4.375,
+            8.75
+          ],
+          [
+            4.416666666666667,
+            8.833333333333334
+          ],
+          [
+            4.458333333333333,
+            8.916666666666666
+          ],
+          [
+            4.5,
+            9
+          ],
+          [
+            4.541666666666667,
+            9.083333333333334
+          ],
+          [
+            4.583333333333333,
+            9.166666666666666
+          ],
+          [
+            4.625,
+            9.25
+          ],
+          [
+            4.666666666666667,
+            9.333333333333334
+          ],
+          [
+            4.708333333333333,
+            9.416666666666666
+          ],
+          [
+            4.75,
+            9.5
+          ],
+          [
+            4.791666666666667,
+            9.583333333333334
+          ],
+          [
+            4.833333333333333,
+            9.666666666666666
+          ],
+          [
+            4.875,
+            9.75
+          ],
+          [
+            4.916666666666667,
+            9.833333333333334
+          ],
+          [
+            4.958333333333333,
+            9.916666666666666
+          ],
+          [
+            5,
+            10
+          ]
+        ]
+      }
+    ]
+  }
+}

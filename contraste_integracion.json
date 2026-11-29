@@ -1,0 +1,1782 @@
+{
+  "total": 222,
+  "aprobados": 222,
+  "controles": [
+    {
+      "control": "1/1 RK2 (punto medio) → Trapecio n=32",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK2 (punto medio) → Trapecio n=64",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK2 (punto medio) → Trapecio n=128",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK2 (punto medio) → Trapecio n=256",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK2 (punto medio) → Simpson 1/3 n=32",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK2 (punto medio) → Simpson 1/3 n=64",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK2 (punto medio) → Simpson 1/3 n=128",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK2 (punto medio) → Simpson 1/3 n=256",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK2 (punto medio) → Romberg n=1",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK2 (punto medio) → Romberg n=2",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK2 (punto medio) → Romberg n=4",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK2 (punto medio) → Romberg n=8",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK2 (punto medio) → Romberg n=16",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK2 (punto medio) → Romberg n=32",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK2 (punto medio) → Romberg n=64",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK4 → Trapecio n=32",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK4 → Trapecio n=64",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK4 → Trapecio n=128",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK4 → Trapecio n=256",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK4 → Simpson 1/3 n=32",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK4 → Simpson 1/3 n=64",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK4 → Simpson 1/3 n=128",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK4 → Simpson 1/3 n=256",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK4 → Romberg n=1",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK4 → Romberg n=2",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK4 → Romberg n=4",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK4 → Romberg n=8",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK4 → Romberg n=16",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK4 → Romberg n=32",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/1 RK4 → Romberg n=64",
+      "valor": 12.5,
+      "referencia": 12.5,
+      "error": 0.0,
+      "limite": 1.3500000000000002e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK2 (punto medio) → Trapecio n=16",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK2 (punto medio) → Trapecio n=32",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK2 (punto medio) → Trapecio n=64",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK2 (punto medio) → Trapecio n=128",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK2 (punto medio) → Simpson 1/3 n=16",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK2 (punto medio) → Simpson 1/3 n=32",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK2 (punto medio) → Simpson 1/3 n=64",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK2 (punto medio) → Simpson 1/3 n=128",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK2 (punto medio) → Romberg n=1",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK2 (punto medio) → Romberg n=2",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK2 (punto medio) → Romberg n=4",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK2 (punto medio) → Romberg n=8",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK2 (punto medio) → Romberg n=16",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK2 (punto medio) → Romberg n=32",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK2 (punto medio) → Romberg n=64",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK4 → Trapecio n=16",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK4 → Trapecio n=32",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK4 → Trapecio n=64",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK4 → Trapecio n=128",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK4 → Simpson 1/3 n=16",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK4 → Simpson 1/3 n=32",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK4 → Simpson 1/3 n=64",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK4 → Simpson 1/3 n=128",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK4 → Romberg n=1",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK4 → Romberg n=2",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK4 → Romberg n=4",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK4 → Romberg n=8",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK4 → Romberg n=16",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK4 → Romberg n=32",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/2 RK4 → Romberg n=64",
+      "valor": 35.0,
+      "referencia": 35.0,
+      "error": 0.0,
+      "limite": 3.6000000000000005e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK2 (punto medio) → Trapecio n=64",
+      "valor": 10.063898237282306,
+      "referencia": 10.063898237282306,
+      "error": 0.0,
+      "limite": 1.1063898237282307e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK2 (punto medio) → Trapecio n=128",
+      "valor": 10.048250460835934,
+      "referencia": 10.04825046083593,
+      "error": 3.552713678800501e-15,
+      "limite": 1.1048250460835932e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK2 (punto medio) → Trapecio n=256",
+      "valor": 10.044338516724329,
+      "referencia": 10.044338516724338,
+      "error": 8.881784197001252e-15,
+      "limite": 1.104433851672434e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK2 (punto medio) → Trapecio n=512",
+      "valor": 10.043360530696436,
+      "referencia": 10.043360530696438,
+      "error": 1.7763568394002505e-15,
+      "limite": 1.1043360530696438e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK2 (punto medio) → Simpson 1/3 n=64",
+      "valor": 10.043175385535568,
+      "referencia": 10.043175385535568,
+      "error": 0.0,
+      "limite": 1.1043175385535569e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK2 (punto medio) → Simpson 1/3 n=128",
+      "valor": 10.043034535353808,
+      "referencia": 10.043034535353806,
+      "error": 1.7763568394002505e-15,
+      "limite": 1.1043034535353808e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK2 (punto medio) → Simpson 1/3 n=256",
+      "valor": 10.043034535353796,
+      "referencia": 10.043034535353808,
+      "error": 1.2434497875801753e-14,
+      "limite": 1.104303453535381e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK2 (punto medio) → Simpson 1/3 n=512",
+      "valor": 10.043034535353792,
+      "referencia": 10.043034535353804,
+      "error": 1.2434497875801753e-14,
+      "limite": 1.1043034535353806e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK2 (punto medio) → Romberg n=1",
+      "valor": 50.63345422014413,
+      "referencia": 50.63345422014413,
+      "error": 0.0,
+      "limite": 5.1633454220144137e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK2 (punto medio) → Romberg n=2",
+      "valor": 17.312384958999054,
+      "referencia": 17.312384958999054,
+      "error": 0.0,
+      "limite": 1.8312384958999055e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK2 (punto medio) → Romberg n=4",
+      "valor": 10.876917844828547,
+      "referencia": 10.87691784482855,
+      "error": 3.552713678800501e-15,
+      "limite": 1.1876917844828552e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK2 (punto medio) → Romberg n=8",
+      "valor": 10.073924025084688,
+      "referencia": 10.073924025084686,
+      "error": 1.7763568394002505e-15,
+      "limite": 1.1073924025084688e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK2 (punto medio) → Romberg n=16",
+      "valor": 10.043444136617017,
+      "referencia": 10.043444136617014,
+      "error": 3.552713678800501e-15,
+      "limite": 1.1043444136617015e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK2 (punto medio) → Romberg n=32",
+      "valor": 10.043141909096006,
+      "referencia": 10.043141909096002,
+      "error": 3.552713678800501e-15,
+      "limite": 1.1043141909096003e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK2 (punto medio) → Romberg n=64",
+      "valor": 10.043141152132556,
+      "referencia": 10.043141152132558,
+      "error": 1.7763568394002505e-15,
+      "limite": 1.1043141152132559e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK4 → Trapecio n=64",
+      "valor": 10.016863837887492,
+      "referencia": 10.016863837887493,
+      "error": 1.7763568394002505e-15,
+      "limite": 1.1016863837887494e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK4 → Trapecio n=128",
+      "valor": 10.001216030975002,
+      "referencia": 10.001216030975,
+      "error": 1.7763568394002505e-15,
+      "limite": 1.1001216030975e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK4 → Trapecio n=256",
+      "valor": 9.997304079246872,
+      "referencia": 9.997304079246875,
+      "error": 3.552713678800501e-15,
+      "limite": 1.0997304079246877e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK4 → Trapecio n=512",
+      "valor": 9.996326091314836,
+      "referencia": 9.996326091314844,
+      "error": 7.105427357601002e-15,
+      "limite": 1.0996326091314844e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK4 → Simpson 1/3 n=64",
+      "valor": 9.99604363980434,
+      "referencia": 9.996043639804341,
+      "error": 1.7763568394002505e-15,
+      "limite": 1.0996043639804343e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK4 → Simpson 1/3 n=128",
+      "valor": 9.9960000953375,
+      "referencia": 9.996000095337502,
+      "error": 1.7763568394002505e-15,
+      "limite": 1.0996000095337504e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK4 → Simpson 1/3 n=256",
+      "valor": 9.996000095337502,
+      "referencia": 9.996000095337504,
+      "error": 1.7763568394002505e-15,
+      "limite": 1.0996000095337505e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK4 → Simpson 1/3 n=512",
+      "valor": 9.996000095337498,
+      "referencia": 9.996000095337502,
+      "error": 3.552713678800501e-15,
+      "limite": 1.0996000095337504e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK4 → Romberg n=1",
+      "valor": 50.63335563752013,
+      "referencia": 50.63335563752013,
+      "error": 0.0,
+      "limite": 5.1633355637520136e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK4 → Romberg n=2",
+      "valor": 17.30208413864368,
+      "referencia": 17.30208413864368,
+      "error": 0.0,
+      "limite": 1.8302084138643677e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK4 → Romberg n=4",
+      "valor": 10.839966375742277,
+      "referencia": 10.839966375742273,
+      "error": 3.552713678800501e-15,
+      "limite": 1.1839966375742275e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK4 → Romberg n=8",
+      "valor": 10.027441241820398,
+      "referencia": 10.027441241820403,
+      "error": 5.329070518200751e-15,
+      "limite": 1.1027441241820404e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK4 → Romberg n=16",
+      "valor": 9.996321169087134,
+      "referencia": 9.996321169087132,
+      "error": 1.7763568394002505e-15,
+      "limite": 1.0996321169087133e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK4 → Romberg n=32",
+      "valor": 9.996009708227705,
+      "referencia": 9.996009708227705,
+      "error": 0.0,
+      "limite": 1.0996009708227707e-08,
+      "ok": true
+    },
+    {
+      "control": "1/3 RK4 → Romberg n=64",
+      "valor": 9.996008920783703,
+      "referencia": 9.996008920783705,
+      "error": 1.7763568394002505e-15,
+      "limite": 1.0996008920783706e-08,
+      "ok": true
+    },
+    {
+      "control": "2/1 D0 calibrado",
+      "valor": 0.08,
+      "referencia": 0.08,
+      "error": 0.0,
+      "limite": 1.8e-10,
+      "ok": true
+    },
+    {
+      "control": "2/1 Bisección · calibrado",
+      "valor": 47.82329983013922,
+      "referencia": 47.82329983125268,
+      "error": 1.1134630995002226e-09,
+      "limite": 2.956465996625054e-08,
+      "ok": true
+    },
+    {
+      "control": "2/1 Newton-Raphson · calibrado",
+      "valor": 47.82329983125268,
+      "referencia": 47.82329983125268,
+      "error": 0.0,
+      "limite": 2.956465996625054e-08,
+      "ok": true
+    },
+    {
+      "control": "2/1 Secante · calibrado",
+      "valor": 47.82329983125268,
+      "referencia": 47.82329983125268,
+      "error": 0.0,
+      "limite": 2.956465996625054e-08,
+      "ok": true
+    },
+    {
+      "control": "2/2 D0 calibrado",
+      "valor": 0.08000000000000004,
+      "referencia": 0.08000000000000004,
+      "error": 0.0,
+      "limite": 1.8000000000000005e-10,
+      "ok": true
+    },
+    {
+      "control": "2/2 Bisección · calibrado",
+      "valor": 25.31128874090342,
+      "referencia": 25.31128874149275,
+      "error": 5.893276977531059e-10,
+      "limite": 2.506225774829855e-08,
+      "ok": true
+    },
+    {
+      "control": "2/2 Newton-Raphson · calibrado",
+      "valor": 25.31128874149275,
+      "referencia": 25.31128874149275,
+      "error": 0.0,
+      "limite": 2.506225774829855e-08,
+      "ok": true
+    },
+    {
+      "control": "2/2 Secante · calibrado",
+      "valor": 25.31128874149275,
+      "referencia": 25.31128874149275,
+      "error": 0.0,
+      "limite": 2.506225774829855e-08,
+      "ok": true
+    },
+    {
+      "control": "2/3 D0 calibrado",
+      "valor": 0.07999999999708565,
+      "referencia": 0.07999999999702756,
+      "error": 5.809241976351132e-14,
+      "limite": 1.7999999999702758e-10,
+      "ok": true
+    },
+    {
+      "control": "2/3 Bisección · calibrado",
+      "valor": 61.80352920718295,
+      "referencia": 61.80352920890373,
+      "error": 1.720785292036453e-09,
+      "limite": 3.2360705841780744e-08,
+      "ok": true
+    },
+    {
+      "control": "2/3 Newton-Raphson · calibrado",
+      "valor": 61.80352920896661,
+      "referencia": 61.80352920890373,
+      "error": 6.287592668741127e-11,
+      "limite": 3.2360705841780744e-08,
+      "ok": true
+    },
+    {
+      "control": "2/3 Secante · calibrado",
+      "valor": 61.803529208688595,
+      "referencia": 61.80352920890373,
+      "error": 2.1513812953344313e-10,
+      "limite": 3.2360705841780744e-08,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK2 (punto medio) → Trapecio n=128",
+      "valor": 0.007160237333587598,
+      "referencia": 0.007160237333587602,
+      "error": 3.469446951953614e-18,
+      "limite": 1.0071602373335877e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK2 (punto medio) → Trapecio n=256",
+      "valor": 0.007160049938678499,
+      "referencia": 0.0071600499386785,
+      "error": 1.734723475976807e-18,
+      "limite": 1.0071600499386785e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK2 (punto medio) → Trapecio n=512",
+      "valor": 0.007160038342889797,
+      "referencia": 0.007160038342889806,
+      "error": 8.673617379884035e-18,
+      "limite": 1.0071600383428899e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK2 (punto medio) → Trapecio n=1024",
+      "valor": 0.007160037627050702,
+      "referencia": 0.007160037627050693,
+      "error": 9.540979117872439e-18,
+      "limite": 1.0071600376270507e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK2 (punto medio) → Simpson 1/3 n=128",
+      "valor": 0.007160153254514194,
+      "referencia": 0.007160153254514199,
+      "error": 4.336808689942018e-18,
+      "limite": 1.0071601532545143e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK2 (punto medio) → Simpson 1/3 n=256",
+      "valor": 0.0071599874737087975,
+      "referencia": 0.0071599874737087975,
+      "error": 0.0,
+      "limite": 1.007159987473709e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK2 (punto medio) → Simpson 1/3 n=512",
+      "valor": 0.007160034477626905,
+      "referencia": 0.007160034477626905,
+      "error": 0.0,
+      "limite": 1.0071600344776269e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK2 (punto medio) → Simpson 1/3 n=1024",
+      "valor": 0.0071600373884376615,
+      "referencia": 0.007160037388437656,
+      "error": 5.204170427930421e-18,
+      "limite": 1.0071600373884378e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK2 (punto medio) → Romberg n=1",
+      "valor": 0.060000052399967085,
+      "referencia": 0.060000052399967085,
+      "error": 0.0,
+      "limite": 1.0600000523999672e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK2 (punto medio) → Romberg n=2",
+      "valor": 0.020220177001260928,
+      "referencia": 0.02022017700126092,
+      "error": 6.938893903907228e-18,
+      "limite": 1.020220177001261e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK2 (punto medio) → Romberg n=4",
+      "valor": 0.012133497465592034,
+      "referencia": 0.01213349746559203,
+      "error": 3.469446951953614e-18,
+      "limite": 1.012133497465592e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK2 (punto medio) → Romberg n=8",
+      "valor": 0.01115268006779369,
+      "referencia": 0.011152680067793692,
+      "error": 1.734723475976807e-18,
+      "limite": 1.0111526800677938e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK2 (punto medio) → Romberg n=16",
+      "valor": 0.004878988865755809,
+      "referencia": 0.004878988865755809,
+      "error": 0.0,
+      "limite": 1.0048789888657559e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK2 (punto medio) → Romberg n=32",
+      "valor": 0.007308708914389876,
+      "referencia": 0.007308708914389876,
+      "error": 0.0,
+      "limite": 1.00730870891439e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK2 (punto medio) → Romberg n=64",
+      "valor": 0.007158332279195007,
+      "referencia": 0.007158332279195001,
+      "error": 6.071532165918825e-18,
+      "limite": 1.0071583322791951e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK4 → Trapecio n=128",
+      "valor": 0.007249881764473121,
+      "referencia": 0.007249881764473121,
+      "error": 0.0,
+      "limite": 1.0072498817644731e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK4 → Trapecio n=256",
+      "valor": 0.007249862250456693,
+      "referencia": 0.007249862250456704,
+      "error": 1.1275702593849246e-17,
+      "limite": 1.0072498622504567e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK4 → Trapecio n=512",
+      "valor": 0.00724986111176365,
+      "referencia": 0.0072498611117636546,
+      "error": 4.336808689942018e-18,
+      "limite": 1.0072498611117636e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK4 → Trapecio n=1024",
+      "valor": 0.007249861058594177,
+      "referencia": 0.007249861058594178,
+      "error": 8.673617379884035e-19,
+      "limite": 1.0072498610585943e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK4 → Simpson 1/3 n=128",
+      "valor": 0.007249846675655678,
+      "referencia": 0.007249846675655676,
+      "error": 1.734723475976807e-18,
+      "limite": 1.0072498466756558e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK4 → Simpson 1/3 n=256",
+      "valor": 0.007249855745784565,
+      "referencia": 0.0072498557457845655,
+      "error": 8.673617379884035e-19,
+      "limite": 1.0072498557457847e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK4 → Simpson 1/3 n=512",
+      "valor": 0.007249860732199308,
+      "referencia": 0.007249860732199305,
+      "error": 2.6020852139652106e-18,
+      "limite": 1.0072498607321994e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK4 → Simpson 1/3 n=1024",
+      "valor": 0.007249861040871009,
+      "referencia": 0.007249861040871021,
+      "error": 1.214306433183765e-17,
+      "limite": 1.0072498610408712e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK4 → Romberg n=1",
+      "valor": 0.06000025589728302,
+      "referencia": 0.06000025589728302,
+      "error": 0.0,
+      "limite": 1.060000255897283e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK4 → Romberg n=2",
+      "valor": 0.020193960689291135,
+      "referencia": 0.020193960689291135,
+      "error": 0.0,
+      "limite": 1.0201939606892913e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK4 → Romberg n=4",
+      "valor": 0.01209778207551295,
+      "referencia": 0.012097782075512946,
+      "error": 3.469446951953614e-18,
+      "limite": 1.012097782075513e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK4 → Romberg n=8",
+      "valor": 0.011143340662866248,
+      "referencia": 0.011143340662866257,
+      "error": 8.673617379884035e-18,
+      "limite": 1.0111433406628662e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK4 → Romberg n=16",
+      "valor": 0.005008220809781777,
+      "referencia": 0.0050082208097817745,
+      "error": 2.6020852139652106e-18,
+      "limite": 1.0050082208097819e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK4 → Romberg n=32",
+      "valor": 0.007396411498789123,
+      "referencia": 0.007396411498789121,
+      "error": 1.734723475976807e-18,
+      "limite": 1.0073964114987892e-09,
+      "ok": true
+    },
+    {
+      "control": "3/1 RK4 → Romberg n=64",
+      "valor": 0.007248032479056338,
+      "referencia": 0.007248032479056338,
+      "error": 0.0,
+      "limite": 1.0072480324790565e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK2 (punto medio) → Trapecio n=64",
+      "valor": 4.301449097052002,
+      "referencia": 4.301449097052002,
+      "error": 0.0,
+      "limite": 5.301449097052002e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK2 (punto medio) → Trapecio n=128",
+      "valor": 4.293633455202516,
+      "referencia": 4.2936334552025155,
+      "error": 8.881784197001252e-16,
+      "limite": 5.293633455202516e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK2 (punto medio) → Trapecio n=256",
+      "valor": 4.2920606196210365,
+      "referencia": 4.2920606196210365,
+      "error": 0.0,
+      "limite": 5.292060619621037e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK2 (punto medio) → Trapecio n=512",
+      "valor": 4.291690447959972,
+      "referencia": 4.291690447959979,
+      "error": 7.105427357601002e-15,
+      "limite": 5.291690447959979e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK2 (punto medio) → Simpson 1/3 n=64",
+      "valor": 4.293103787680319,
+      "referencia": 4.2931037876803195,
+      "error": 8.881784197001252e-16,
+      "limite": 5.29310378768032e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK2 (punto medio) → Simpson 1/3 n=128",
+      "valor": 4.291028241252688,
+      "referencia": 4.291028241252687,
+      "error": 8.881784197001252e-16,
+      "limite": 5.291028241252687e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK2 (punto medio) → Simpson 1/3 n=256",
+      "valor": 4.291536341093873,
+      "referencia": 4.291536341093876,
+      "error": 2.6645352591003757e-15,
+      "limite": 5.291536341093876e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK2 (punto medio) → Simpson 1/3 n=512",
+      "valor": 4.291567057406289,
+      "referencia": 4.291567057406294,
+      "error": 4.440892098500626e-15,
+      "limite": 5.291567057406294e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK2 (punto medio) → Romberg n=1",
+      "valor": 2.9869949674058045,
+      "referencia": 2.9869949674058054,
+      "error": 8.881784197001252e-16,
+      "limite": 3.986994967405805e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK2 (punto medio) → Romberg n=2",
+      "valor": 6.450900546809895,
+      "referencia": 6.450900546809896,
+      "error": 8.881784197001252e-16,
+      "limite": 7.450900546809896e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK2 (punto medio) → Romberg n=4",
+      "valor": 5.911393112618928,
+      "referencia": 5.911393112618928,
+      "error": 0.0,
+      "limite": 6.911393112618928e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK2 (punto medio) → Romberg n=8",
+      "valor": 5.899109713652815,
+      "referencia": 5.899109713652815,
+      "error": 0.0,
+      "limite": 6.899109713652816e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK2 (punto medio) → Romberg n=16",
+      "valor": 3.7930660338181577,
+      "referencia": 3.793066033818159,
+      "error": 1.3322676295501878e-15,
+      "limite": 4.793066033818159e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK2 (punto medio) → Romberg n=32",
+      "valor": 4.31858579857082,
+      "referencia": 4.318585798570817,
+      "error": 2.6645352591003757e-15,
+      "limite": 5.318585798570817e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK2 (punto medio) → Romberg n=64",
+      "valor": 4.293156049575172,
+      "referencia": 4.293156049575173,
+      "error": 8.881784197001252e-16,
+      "limite": 5.293156049575173e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK4 → Trapecio n=64",
+      "valor": 3.9042111400734862,
+      "referencia": 3.9042111400734854,
+      "error": 8.881784197001252e-16,
+      "limite": 4.904211140073485e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK4 → Trapecio n=128",
+      "valor": 3.8994908997503144,
+      "referencia": 3.899490899750314,
+      "error": 4.440892098500626e-16,
+      "limite": 4.899490899750314e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK4 → Trapecio n=256",
+      "valor": 3.898355470562973,
+      "referencia": 3.8983554705629735,
+      "error": 4.440892098500626e-16,
+      "limite": 4.898355470562973e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK4 → Trapecio n=512",
+      "valor": 3.8980743225012704,
+      "referencia": 3.898074322501271,
+      "error": 4.440892098500626e-16,
+      "limite": 4.8980743225012705e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK4 → Simpson 1/3 n=64",
+      "valor": 3.8979422366756715,
+      "referencia": 3.897942236675671,
+      "error": 4.440892098500626e-16,
+      "limite": 4.897942236675671e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK4 → Simpson 1/3 n=128",
+      "valor": 3.8979174863092587,
+      "referencia": 3.8979174863092574,
+      "error": 1.3322676295501878e-15,
+      "limite": 4.897917486309257e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK4 → Simpson 1/3 n=256",
+      "valor": 3.897976994167191,
+      "referencia": 3.897976994167193,
+      "error": 1.7763568394002505e-15,
+      "limite": 4.897976994167193e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK4 → Simpson 1/3 n=512",
+      "valor": 3.897980606480701,
+      "referencia": 3.8979806064807034,
+      "error": 2.220446049250313e-15,
+      "limite": 4.8979806064807035e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK4 → Romberg n=1",
+      "valor": 1.573992779345755,
+      "referencia": 1.5739927793457555,
+      "error": 4.440892098500626e-16,
+      "limite": 2.5739927793457557e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK4 → Romberg n=2",
+      "valor": 5.0120654481099205,
+      "referencia": 5.0120654481099205,
+      "error": 0.0,
+      "limite": 6.012065448109921e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK4 → Romberg n=4",
+      "valor": 4.444626750362322,
+      "referencia": 4.444626750362325,
+      "error": 2.6645352591003757e-15,
+      "limite": 5.444626750362325e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK4 → Romberg n=8",
+      "valor": 4.434352304227594,
+      "referencia": 4.434352304227596,
+      "error": 1.7763568394002505e-15,
+      "limite": 5.434352304227596e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK4 → Romberg n=16",
+      "valor": 3.823710901375608,
+      "referencia": 3.823710901375608,
+      "error": 0.0,
+      "limite": 4.823710901375608e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK4 → Romberg n=32",
+      "valor": 3.896053084601274,
+      "referencia": 3.8960530846012755,
+      "error": 1.3322676295501878e-15,
+      "limite": 4.896053084601275e-09,
+      "ok": true
+    },
+    {
+      "control": "3/2 RK4 → Romberg n=64",
+      "valor": 3.8983116341907533,
+      "referencia": 3.898311634190751,
+      "error": 2.220446049250313e-15,
+      "limite": 4.8983116341907516e-09,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK2 (punto medio) → Trapecio n=128",
+      "valor": 15.900303875235913,
+      "referencia": 15.900303875235913,
+      "error": 0.0,
+      "limite": 1.690030387523591e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK2 (punto medio) → Trapecio n=256",
+      "valor": 15.891135397675939,
+      "referencia": 15.891135397675939,
+      "error": 0.0,
+      "limite": 1.689113539767594e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK2 (punto medio) → Trapecio n=512",
+      "valor": 15.888939375724751,
+      "referencia": 15.888939375724746,
+      "error": 5.329070518200751e-15,
+      "limite": 1.6888939375724748e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK2 (punto medio) → Trapecio n=1024",
+      "valor": 15.888396327201626,
+      "referencia": 15.88839632720162,
+      "error": 5.329070518200751e-15,
+      "limite": 1.688839632720162e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK2 (punto medio) → Simpson 1/3 n=128",
+      "valor": 15.88856111191951,
+      "referencia": 15.888561111919513,
+      "error": 3.552713678800501e-15,
+      "limite": 1.6888561111919514e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK2 (punto medio) → Simpson 1/3 n=256",
+      "valor": 15.888079238489278,
+      "referencia": 15.88807923848928,
+      "error": 1.7763568394002505e-15,
+      "limite": 1.688807923848928e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK2 (punto medio) → Simpson 1/3 n=512",
+      "valor": 15.888207368407679,
+      "referencia": 15.888207368407684,
+      "error": 5.329070518200751e-15,
+      "limite": 1.6888207368407685e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK2 (punto medio) → Simpson 1/3 n=1024",
+      "valor": 15.888215311027238,
+      "referencia": 15.888215311027247,
+      "error": 8.881784197001252e-15,
+      "limite": 1.6888215311027247e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK2 (punto medio) → Romberg n=1",
+      "valor": 14.123552326188026,
+      "referencia": 14.123552326188026,
+      "error": 0.0,
+      "limite": 1.5123552326188027e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK2 (punto medio) → Romberg n=2",
+      "valor": 17.9309205351712,
+      "referencia": 17.930920535171204,
+      "error": 3.552713678800501e-15,
+      "limite": 1.8930920535171206e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK2 (punto medio) → Romberg n=4",
+      "valor": 17.79005343190947,
+      "referencia": 17.79005343190947,
+      "error": 0.0,
+      "limite": 1.879005343190947e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK2 (punto medio) → Romberg n=8",
+      "valor": 17.78793308376786,
+      "referencia": 17.78793308376786,
+      "error": 0.0,
+      "limite": 1.878793308376786e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK2 (punto medio) → Romberg n=16",
+      "valor": 16.314088329568946,
+      "referencia": 16.314088329568943,
+      "error": 3.552713678800501e-15,
+      "limite": 1.7314088329568943e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK2 (punto medio) → Romberg n=32",
+      "valor": 15.805608059348375,
+      "referencia": 15.805608059348371,
+      "error": 3.552713678800501e-15,
+      "limite": 1.6805608059348372e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK2 (punto medio) → Romberg n=64",
+      "valor": 15.890678686352391,
+      "referencia": 15.890678686352395,
+      "error": 3.552713678800501e-15,
+      "limite": 1.6890678686352394e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK4 → Trapecio n=128",
+      "valor": 15.34636348509704,
+      "referencia": 15.346363485097044,
+      "error": 3.552713678800501e-15,
+      "limite": 1.6346363485097042e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK4 → Trapecio n=256",
+      "valor": 15.3386355118873,
+      "referencia": 15.338635511887302,
+      "error": 1.7763568394002505e-15,
+      "limite": 1.6338635511887303e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK4 → Trapecio n=512",
+      "valor": 15.33671622756317,
+      "referencia": 15.336716227563176,
+      "error": 7.105427357601002e-15,
+      "limite": 1.6336716227563175e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK4 → Trapecio n=1024",
+      "valor": 15.336237195491911,
+      "referencia": 15.336237195491913,
+      "error": 1.7763568394002505e-15,
+      "limite": 1.6336237195491913e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK4 → Simpson 1/3 n=128",
+      "valor": 15.336042384559457,
+      "referencia": 15.336042384559462,
+      "error": 5.329070518200751e-15,
+      "limite": 1.633604238455946e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK4 → Simpson 1/3 n=256",
+      "valor": 15.336059520817395,
+      "referencia": 15.33605952081739,
+      "error": 5.329070518200751e-15,
+      "limite": 1.633605952081739e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK4 → Simpson 1/3 n=512",
+      "valor": 15.33607646612179,
+      "referencia": 15.3360764661218,
+      "error": 8.881784197001252e-15,
+      "limite": 1.63360764661218e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK4 → Simpson 1/3 n=1024",
+      "valor": 15.33607751813483,
+      "referencia": 15.336077518134825,
+      "error": 5.329070518200751e-15,
+      "limite": 1.6336077518134825e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK4 → Romberg n=1",
+      "valor": 10.75982310079592,
+      "referencia": 10.75982310079592,
+      "error": 0.0,
+      "limite": 1.1759823100795922e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK4 → Romberg n=2",
+      "valor": 15.986035600430531,
+      "referencia": 15.986035600430531,
+      "error": 0.0,
+      "limite": 1.698603560043053e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK4 → Romberg n=4",
+      "valor": 15.691750759997255,
+      "referencia": 15.691750759997255,
+      "error": 0.0,
+      "limite": 1.6691750759997256e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK4 → Romberg n=8",
+      "valor": 15.691695118348047,
+      "referencia": 15.691695118348047,
+      "error": 0.0,
+      "limite": 1.6691695118348046e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK4 → Romberg n=16",
+      "valor": 16.302961793332685,
+      "referencia": 16.302961793332674,
+      "error": 1.0658141036401503e-14,
+      "limite": 1.7302961793332673e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK4 → Romberg n=32",
+      "valor": 15.222584212858102,
+      "referencia": 15.222584212858111,
+      "error": 8.881784197001252e-15,
+      "limite": 1.622258421285811e-08,
+      "ok": true
+    },
+    {
+      "control": "3/3 RK4 → Romberg n=64",
+      "valor": 15.338524715550095,
+      "referencia": 15.33852471555009,
+      "error": 5.329070518200751e-15,
+      "limite": 1.633852471555009e-08,
+      "ok": true
+    },
+    {
+      "control": "4/1 sesgo 1",
+      "valor": 0.03,
+      "referencia": 0.03,
+      "error": 0.0,
+      "limite": 1.03e-08,
+      "ok": true
+    },
+    {
+      "control": "4/1 sesgo 2",
+      "valor": -0.014999999999999996,
+      "referencia": -0.014999999999999996,
+      "error": 0.0,
+      "limite": 1.015e-08,
+      "ok": true
+    },
+    {
+      "control": "4/1 sesgo 3",
+      "valor": 0.0075000000000000015,
+      "referencia": 0.0075000000000000015,
+      "error": 0.0,
+      "limite": 1.0075000000000001e-08,
+      "ok": true
+    },
+    {
+      "control": "4/1 sesgo 4",
+      "valor": -0.01,
+      "referencia": -0.01,
+      "error": 0.0,
+      "limite": 1.01e-08,
+      "ok": true
+    },
+    {
+      "control": "4/1 Lagrange cruce",
+      "valor": 0.5236028166489568,
+      "referencia": 0.5236028166485384,
+      "error": 4.184430579812215e-13,
+      "limite": 2.1047205633297076e-08,
+      "ok": true
+    },
+    {
+      "control": "4/1 Newton (diferencias divididas) cruce",
+      "valor": 0.5236028166489566,
+      "referencia": 0.5236028166485384,
+      "error": 4.1822101337629647e-13,
+      "limite": 2.1047205633297076e-08,
+      "ok": true
+    },
+    {
+      "control": "4/1 Spline cúbico natural cruce",
+      "valor": 0.5236320449391936,
+      "referencia": 0.5236320449388046,
+      "error": 3.8902214782865485e-13,
+      "limite": 2.104726408987761e-08,
+      "ok": true
+    },
+    {
+      "control": "4/1 Lagrange · calibrado RMSE",
+      "valor": 9.007644782742108e-06,
+      "referencia": 9.007644782730821e-06,
+      "error": 1.1287561055110806e-17,
+      "limite": 1.0000180152895655e-08,
+      "ok": true
+    },
+    {
+      "control": "4/1 Newton (diferencias divididas) · calibrado RMSE",
+      "valor": 9.007644782727465e-06,
+      "referencia": 9.007644782730821e-06,
+      "error": 3.355944537021538e-18,
+      "limite": 1.0000180152895655e-08,
+      "ok": true
+    },
+    {
+      "control": "4/1 Spline cúbico natural · calibrado RMSE",
+      "valor": 5.056592616121908e-05,
+      "referencia": 5.0565926161226603e-05,
+      "error": 7.521652571618187e-18,
+      "limite": 1.0001011318523224e-08,
+      "ok": true
+    },
+    {
+      "control": "4/2 sesgo 1",
+      "valor": 0.029999999999999975,
+      "referencia": 0.029999999999999985,
+      "error": 1.0408340855860843e-17,
+      "limite": 1.03e-08,
+      "ok": true
+    },
+    {
+      "control": "4/2 sesgo 2",
+      "valor": -0.015000000000000029,
+      "referencia": -0.015000000000000017,
+      "error": 1.214306433183765e-17,
+      "limite": 1.015e-08,
+      "ok": true
+    },
+    {
+      "control": "4/2 sesgo 3",
+      "valor": 0.007499999999999975,
+      "referencia": 0.007499999999999986,
+      "error": 1.1275702593849246e-17,
+      "limite": 1.0075000000000001e-08,
+      "ok": true
+    },
+    {
+      "control": "4/2 sesgo 4",
+      "valor": -0.010000000000000024,
+      "referencia": -0.010000000000000014,
+      "error": 1.0408340855860843e-17,
+      "limite": 1.0100000000000001e-08,
+      "ok": true
+    },
+    {
+      "control": "4/2 Lagrange cruce",
+      "valor": 0.5555835965899052,
+      "referencia": 0.555583596590218,
+      "error": 3.128608483393691e-13,
+      "limite": 2.1111167193180435e-08,
+      "ok": true
+    },
+    {
+      "control": "4/2 Newton (diferencias divididas) cruce",
+      "valor": 0.5555835965899054,
+      "referencia": 0.555583596590218,
+      "error": 3.126388037344441e-13,
+      "limite": 2.1111167193180435e-08,
+      "ok": true
+    },
+    {
+      "control": "4/2 Spline cúbico natural cruce",
+      "valor": 0.5421777876507112,
+      "referencia": 0.5421777876507119,
+      "error": 6.661338147750939e-16,
+      "limite": 2.1084355575301425e-08,
+      "ok": true
+    },
+    {
+      "control": "4/2 Lagrange · calibrado RMSE",
+      "valor": 0.024566561118925315,
+      "referencia": 0.024566561118925228,
+      "error": 8.673617379884035e-17,
+      "limite": 1.0491331222378505e-08,
+      "ok": true
+    },
+    {
+      "control": "4/2 Newton (diferencias divididas) · calibrado RMSE",
+      "valor": 0.024566561118925537,
+      "referencia": 0.024566561118925228,
+      "error": 3.0878077872387166e-16,
+      "limite": 1.0491331222378505e-08,
+      "ok": true
+    },
+    {
+      "control": "4/2 Spline cúbico natural · calibrado RMSE",
+      "valor": 0.012477833973217771,
+      "referencia": 0.012477833973217781,
+      "error": 1.0408340855860843e-17,
+      "limite": 1.0249556679464356e-08,
+      "ok": true
+    },
+    {
+      "control": "4/3 sesgo 1",
+      "valor": 0.03000000000176943,
+      "referencia": 0.030000000001329512,
+      "error": 4.3991893461381437e-13,
+      "limite": 1.0300000000013296e-08,
+      "ok": true
+    },
+    {
+      "control": "4/3 sesgo 2",
+      "valor": -0.014999999998230568,
+      "referencia": -0.014999999998670487,
+      "error": 4.3991893461381437e-13,
+      "limite": 1.0149999999986705e-08,
+      "ok": true
+    },
+    {
+      "control": "4/3 sesgo 3",
+      "valor": 0.007500000001769429,
+      "referencia": 0.0075000000013295135,
+      "error": 4.399154651668624e-13,
+      "limite": 1.0075000000013295e-08,
+      "ok": true
+    },
+    {
+      "control": "4/3 sesgo 4",
+      "valor": -0.009999999998230575,
+      "referencia": -0.009999999998670489,
+      "error": 4.3991373044338644e-13,
+      "limite": 1.0099999999986705e-08,
+      "ok": true
+    },
+    {
+      "control": "4/3 Lagrange cruce",
+      "valor": 0.23034825683410132,
+      "referencia": 0.23034825683409083,
+      "error": 1.049160758270773e-14,
+      "limite": 2.046069651366818e-08,
+      "ok": true
+    },
+    {
+      "control": "4/3 Newton (diferencias divididas) cruce",
+      "valor": 0.23034825683410137,
+      "referencia": 0.23034825683409083,
+      "error": 1.0547118733938987e-14,
+      "limite": 2.046069651366818e-08,
+      "ok": true
+    },
+    {
+      "control": "4/3 Spline cúbico natural cruce",
+      "valor": 0.5235871953598141,
+      "referencia": 0.5235871953594474,
+      "error": 3.667066650336892e-13,
+      "limite": 2.1047174390718894e-08,
+      "ok": true
+    },
+    {
+      "control": "4/3 Lagrange · calibrado RMSE",
+      "valor": 14371.71948932542,
+      "referencia": 14371.719489325353,
+      "error": 6.730260793119669e-11,
+      "limite": 0.00028744438978650703,
+      "ok": true
+    },
+    {
+      "control": "4/3 Newton (diferencias divididas) · calibrado RMSE",
+      "valor": 14371.719489325327,
+      "referencia": 14371.719489325353,
+      "error": 2.546585164964199e-11,
+      "limite": 0.00028744438978650703,
+      "ok": true
+    },
+    {
+      "control": "4/3 Spline cúbico natural · calibrado RMSE",
+      "valor": 0.01916151767770336,
+      "referencia": 0.019161517677703358,
+      "error": 3.469446951953614e-18,
+      "limite": 1.0383230353554067e-08,
+      "ok": true
+    }
+  ]
+}
